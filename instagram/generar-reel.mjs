@@ -2,7 +2,7 @@
 // Uso: node <carpeta>/generar-reel.mjs <slug> [--foto 1.0 5.0 …]
 // Salida: <carpeta>/reels/<slug>.mp4 (y portada <slug>.jpg)
 // Ritmo rápido: una sola locución seguida (voz de Lydia, ElevenLabs con marcas de tiempo), subtítulos
-// palabra a palabra, cortes con golpe de cámara, música de fondo y efectos de sonido.
+// palabra a palabra, cortes con golpe de cámara y efectos de sonido suaves. Sin música.
 // Graba fotograma a fotograma con Chrome por el protocolo DevTools (sin dependencias) y monta con FFmpeg.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -320,8 +320,9 @@ if (fotos) {
   await captura(Math.min(escenas[0].fin - 0.15, 1.2), path.join(SALIDA, `${reel.slug}.jpg`));
   const mp4 = path.join(SALIDA, `${reel.slug}.mp4`);
 
-  // Audio: voz + música de fondo (musica/<pilar>.mp3 o base.mp3) + efectos en cada corte y en cada cifra
-  const musica = [path.join(AQUI, 'musica', `${reel.pilar}.mp3`), path.join(AQUI, 'musica', 'base.mp3')].find((m) => fs.existsSync(m));
+  // Audio: voz + efectos suaves en cada corte y en cada cifra
+  // Sin música: suena a anuncio y no estamos haciendo anuncios (decisión del usuario, 18-12)
+  const musica = null;
   const sCorte = await sonido('corte', 0.6), sGolpe = await sonido('golpe', 0.5);
   const entradas = ['-f', 'lavfi', '-t', String(DURACION), '-i', 'anullsrc=r=44100:cl=stereo'];
   const partes = ['[1:a]anull[base]'];
