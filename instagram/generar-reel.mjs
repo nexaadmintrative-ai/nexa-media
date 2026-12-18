@@ -348,5 +348,7 @@ if (fotos) {
     '-r', String(FPS), '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', mp4], { stdio: 'inherit' });
   console.log(`${mp4} (${DURACION.toFixed(1)} s)`);
 }
-ws.close(); chrome.kill();
-fs.rmSync(tmpDir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+ws.close();
+// Esperar a que Chrome se cierre antes de borrar su carpeta (en Linux sigue escribiendo un momento)
+await new Promise((r) => { chrome.once('exit', r); chrome.kill(); setTimeout(r, 5000); });
+try { fs.rmSync(tmpDir, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 }); } catch { /* carpeta temporal: no importa */ }
