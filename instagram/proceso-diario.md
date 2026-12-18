@@ -14,13 +14,13 @@ Web (nexa-web.app) que avisa a autónomos y pequeñas empresas de las novedades 
 
 ## Herramientas
 - Cuenta: Windsor.ai (conector `instagram`, cuenta `17841471269050290`).
-- Imágenes: `node instagram/generar.mjs <slug>` → `instagram/ig/<slug>/1.jpg…` + `historia.jpg`. Contenido en `instagram/carruseles.mjs`.
+- Imágenes: `node instagram/generar.mjs <slug>` → `instagram/ig/<slug>/1.jpg…` (también sale `historia.jpg`, que no se usa). Contenido en `instagram/carruseles.mjs`.
   - Tipos de diapositiva: `portada` (etq, titulo, texto), `barras` (etq, titulo, barras [{n, v, dest}], fuente), `punto` (num o etq, titulo, texto, fuente), `lista` (etq, titulo, items, fuente), `cta` (titulo, texto, aviso {seccion, nota, titulo, boton}, boton).
   - `pilar`: `ia`, `seguridad`, `ayudas` o `nexa` (color del post). Ir alternando para que la cuadrícula tenga ritmo.
   - En los títulos, `<span class="res">…</span>` resalta en color.
 - Subida: `instagram_upload_image` (Windsor) devuelve un enlace de subida. Subir las imágenes con curl y en orden:
   `curl -s -F "file=@instagram/ig/<slug>/1.jpg" -F "file=@…/2.jpg" … '<enlace>'`. Los enlaces resultantes duran 30 minutos: publicar en seguida.
-- Publicar: `instagram_create_carousel_post` (image_urls en orden + caption) e `instagram_create_story` (historia.jpg).
+- Publicar: `instagram_create_carousel_post` (image_urls en orden + caption). No se publica historia: el post lo comparte en historias el usuario, desde Instagram.
 - Métricas y comentarios: `get_data` del conector instagram (campos `media_id`, `media_caption`, `timestamp`, `media_reach`, `media_views`, `media_saved`, `media_shares`, `media_like_count`, `media_comments_count`, `followers_count`, `comment_id`, `comment_text`, `comment_username`, `comment_timestamp`).
 - Las imágenes se guardan en `instagram/ig/` con el commit final de la tarea (rama `claude/instagram`).
 
@@ -48,7 +48,7 @@ Rigor: cada cifra, fecha o caso, comprobado ese mismo día con búsqueda web y c
 2. Buscar en la web la novedad del día para ese pilar (últimos 7 días, España). Elegir la que más afecta a negocios pequeños.
 3. Añadir el carrusel a `carruseles.mjs` (slug `NN-tema`, número correlativo) y generarlo.
 4. Revisar con Read la portada, una diapositiva central y el cierre: texto que no se salga, nada tapado, ortografía.
-5. Subir y publicar el carrusel; después, la historia.
+5. Subir y publicar el carrusel (sin historia).
 6. Responder comentarios pendientes (ver abajo).
 7. Apuntar en `registro.md`: fecha, slug, media_id, tema, fuentes, y las métricas de los posts anteriores (alcance, guardados, compartidos, comentarios) y los seguidores.
 
