@@ -28,6 +28,7 @@ Nota (18-12): Instagram no deja crear Reels de prueba (trial_params) a cuentas c
 | 18-12 (01:10) | 1 | Tarea de comentarios: 0 respondidos (los 4 posts tienen 0 comentarios); 0 ocultados |
 | 18-12 (21:15) | 1 | Alcance / guardados / compartidos / me gusta / comentarios: 01-que-es-nexa 2/0/0/0/0 · 02-ia-microempresas 2/1/0/1/0 · 03-fraude-ceo 2/0/0/0/0 · r01 5/0/0/0/0 · r02 3/0/0/1/0. 0 comentarios pendientes. Datos de Windsor en caché (el plan no permite refrescar al momento). |
 | 18-12 (21:06) | 1 | Tarea de comentarios: 0 respondidos (los 5 posts de los últimos 14 días tienen 0 comentarios); 0 ocultados. Ojo: la caché de Windsor tenía unas 20 h y el plan no permite refrescarla, así que los posts publicados hoy podrían no aparecer todavía |
+| 18-12 (21:25) | 1 | Tarea de comentarios: 0 respondidos (los 5 posts que ve Windsor tienen 0 comentarios); 0 ocultados. La caché de Windsor de los posts tiene unas 20 h y el plan no permite refrescarla: el carrusel 04 y el Reel r04 de hoy aún no aparecen, se revisarán en la próxima pasada |
 
 ## Conclusiones semanales
 (Se rellena los domingos.)
