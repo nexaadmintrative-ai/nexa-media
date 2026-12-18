@@ -1,0 +1,32 @@
+# Registro de Instagram (@nexa_app_)
+
+Punto de partida (17-12-2026): 1 seguidor, 0 publicaciones.
+
+## Publicado
+| Fecha | Slug | media_id | Pilar | Tema | Fuentes |
+|---|---|---|---|---|---|
+| 17-12 | 01-que-es-nexa | 18119300882015217 | nexa | Qué es Nexa | — |
+| 17-12 | 02-ia-microempresas | 18137849206686594 | ia | Solo 1 de cada 5 negocios pequeños usa IA; 4 usos | INE 1T 2026 |
+| 17-12 | 03-fraude-ceo | 18142757926649475 | seguridad | Fraude del CEO por Teams; protocolo en 3 pasos | INCIBE, caso real 13-01-2026 |
+| 18-12 (21:10, con retraso; tarea de las 12:30) | 04-cuota-autonomos-2027 | 18000854955117466 (historia 18121810907025987) | ayudas | Cuota de autónomos 2027: tramos prorrogados, MEI 0,9 → 1 %, subida 0,65-5,10 €/mes | RDL 46/2026, BOE 16-12-2026 (Autónomos y Emprendedor, 16-12); OKDiario 21-11-2026 (estimación de la subida) |
+
+## Reels
+| Fecha | Franja | Slug | media_id | Pilar | Tema | Fuentes |
+|---|---|---|---|---|---|---|
+| 17-12 | 21:00 (publicado el 18-12 a la 01:15, con retraso; como Reel normal, porque Instagram rechazó el Reel de prueba por tener pocos seguidores) | r01-videollamada-ceo | 18065219780584565 | seguridad | Videollamada falsa del CEO | INCIBE 13-01-2026 |
+| 17-12 | 18:30 (normal) | r02-ia-negocios-pequenos | 18102775535399622 | ia | 4 de cada 5 negocios pequeños no usan IA | INE 1T 2026 |
+
+Si hay Reels «pendiente» y ya existe C:\Nexa\nexa-media, publicarlos primero (uno por franja) en lugar de crear uno nuevo.
+
+Nota (18-12): Instagram no deja crear Reels de prueba (trial_params) a cuentas con pocos seguidores. Hasta que la cuenta crezca, el Reel de las 21:00 se publica como Reel normal.
+
+## Métricas
+| Fecha de medición | Seguidores | Notas |
+|---|---|---|
+| 17-12 | 1 | Lanzamiento |
+| 18-12 (01:10) | 1 | Tarea de comentarios: 0 respondidos (los 4 posts tienen 0 comentarios); 0 ocultados |
+| 18-12 (21:15) | 1 | Alcance / guardados / compartidos / me gusta / comentarios: 01-que-es-nexa 2/0/0/0/0 · 02-ia-microempresas 2/1/0/1/0 · 03-fraude-ceo 2/0/0/0/0 · r01 5/0/0/0/0 · r02 3/0/0/1/0. 0 comentarios pendientes. Datos de Windsor en caché (el plan no permite refrescar al momento). |
+| 18-12 (21:06) | 1 | Tarea de comentarios: 0 respondidos (los 5 posts de los últimos 14 días tienen 0 comentarios); 0 ocultados. Ojo: la caché de Windsor tenía unas 20 h y el plan no permite refrescarla, así que los posts publicados hoy podrían no aparecer todavía |
+
+## Conclusiones semanales
+(Se rellena los domingos.)
