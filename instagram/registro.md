@@ -21,6 +21,12 @@ Si hay Reels «pendiente» y ya existe C:\Nexa\nexa-media, publicarlos primero (
 
 Nota (18-12): Instagram no deja crear Reels de prueba (trial_params) a cuentas con pocos seguidores. Hasta que la cuenta crezca, el Reel de las 21:00 se publica como Reel normal.
 
+## Facebook (Metricool)
+Cupo de diciembre: 19 reenvíos (plan gratuito de 20 al mes; el usuario ya había usado 1). Desde el 1-01-2027, no reenviar hasta que decida el usuario.
+
+| Fecha | Franja | Slug | Tipo | N.º del mes | plannerUrl o error |
+|---|---|---|---|---|---|
+
 ## Métricas
 | Fecha de medición | Seguidores | Notas |
 |---|---|---|

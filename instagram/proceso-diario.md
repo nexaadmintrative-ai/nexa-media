@@ -14,6 +14,7 @@ Web (nexa-web.app) que avisa a autónomos y pequeñas empresas de las novedades 
 
 ## Herramientas
 - Cuenta: Windsor.ai (conector `instagram`, cuenta `17841471269050290`).
+- Página de Facebook: Metricool (marca `nexa_app_`, blogId `8256905`). Ver «Reenvío a la página de Facebook».
 - Imágenes: `node instagram/generar.mjs <slug>` → `instagram/ig/<slug>/1.jpg…` (también sale `historia.jpg`, que no se usa). Contenido en `instagram/carruseles.mjs`.
   - Tipos de diapositiva: `portada` (etq, titulo, texto), `barras` (etq, titulo, barras [{n, v, dest}], fuente), `punto` (num o etq, titulo, texto, fuente), `lista` (etq, titulo, items, fuente), `cta` (titulo, texto, aviso {seccion, nota, titulo, boton}, boton).
   - `pilar`: `ia`, `seguridad`, `ayudas` o `nexa` (color del post). Ir alternando para que la cuadrícula tenga ritmo.
@@ -65,6 +66,19 @@ Rigor: cada cifra, fecha o caso, comprobado ese mismo día con búsqueda web y c
 - Publicar con `instagram_create_video_post` (video_url, caption, cover_url, share_to_feed true; trial_params solo a las 21:00).
 - Voz (obligatoria): cada Reel lleva locución con ElevenLabs (en la nube, la clave está en la variable `ELEVENLABS_API_KEY`), voz «Lydia» (mujer, español de España, cálida y con energía; id SDVJaMLoJa7wc3s2sn7d, modelo eleven_multilingual_v2). Se escribe un campo `voz` en el gancho (nivel del reel), en cada punto y en el cierre: frases cortas y habladas, de 5-12 palabras (el gancho, como mucho 12), que digan lo mismo que la pantalla con otras palabras. El cierre de voz termina con «Y sigue a Nexa para no llegar tarde» o similar. Todas las frases se locutan de una vez, seguidas y sin silencios; cada escena dura lo que su frase. El audio se guarda en `reels/audio/<slug>/` (si no cambia el texto, no vuelve a gastar caracteres). Si falta la `voz` de alguna escena, el Reel sale sin voz ni subtítulos: no dejar ninguna vacía.
 - Sin música: el usuario dice que suena a anuncio y no estamos haciendo anuncios. No añadir música de fondo. Solo voz y efectos suaves en `sonidos/` (se crean solos la primera vez).
+
+## Reenvío a la página de Facebook (desde el 19-12-2026)
+Después de publicar en Instagram, lo mismo se publica en la página de Facebook de Nexa con **Metricool** (marca `nexa_app_`, blogId `8256905`, zona horaria Europe/Madrid). Windsor no tiene la página de Facebook conectada: no usar Windsor para esto. Threads no está conectado en ningún sitio: no se reenvía.
+- **Límite:** el plan gratuito de Metricool permite 20 publicaciones al mes y el usuario ya había hecho 1 en diciembre. Quedan **19 hasta el 31-12**. Antes de reenviar, contar las filas de diciembre de la tabla «Facebook (Metricool)» de `registro.md`: si ya hay 19, **no reenviar** y apuntarlo en el registro. Si Metricool responde que se ha llegado al límite, igual: no reintentar y apuntarlo.
+- **Desde el 1-01-2027, no reenviar** hasta que el usuario decida cómo seguir (lo dejó pendiente). Apuntar en el registro que se ha saltado.
+- **Qué se reenvía:** el carrusel de las 12:30 y los Reels de las 14:00 y las 21:00 (todo, mientras quede cupo).
+- **Archivos públicos:** Metricool descarga los archivos desde una URL pública. Usar jsDelivr con el hash de un commit ya subido a `claude/instagram`:
+  - Reel: la misma URL de jsDelivr del vídeo que se ha usado para Instagram (`…/reels/<slug>.mp4`). Portada: `videoCoverMilliseconds` 0 (no `videoThumbnailUrl`).
+  - Carrusel: hacer antes `git add instagram/ig/<slug>` + commit + `git pull --rebase` + push, y usar `https://cdn.jsdelivr.net/gh/nexaadmintrative-ai/nexa-media@<hash>/instagram/ig/<slug>/1.jpg`, `2.jpg`… en orden. Comprobar la primera con curl (`200 image/jpeg`). No usar los enlaces de Windsor: caducan a los 30 minutos.
+- **Publicar:** `createScheduledPost` con `blogId` 8256905, `date` = ahora + 5 minutos (hora de Madrid, formato `YYYY-MM-DDTHH:MM:SS+01:00`; no puede ser una hora pasada), y en `info`: `autoPublish` true, `draft` false, `providers` `[{"network":"facebook"}]`, `publicationDate` {dateTime, timezone "Europe/Madrid"}, `media` con las URL en orden, `text` y `facebookData` `{"type":"REEL"}` para los Reels o `{"type":"POST"}` para el carrusel.
+- **Texto:** el mismo que en Instagram, pero cambiando «enlace en la biografía» por el enlace directo `https://nexa-web.app/?utm_source=facebook&utm_medium=social&utm_campaign=instagram` y quitando «Comenta SÍ o NO» si habla de Instagram. Sin hashtags de más.
+- Si falla, reintentar una vez; si vuelve a fallar, apuntar el error y seguir (Instagram ya está publicado: no deshacer nada).
+- Apuntar cada reenvío en la tabla «Facebook (Metricool)» de `registro.md`: fecha, franja, slug, tipo (carrusel o Reel), número del mes (n/19) y el `plannerUrl` o el error.
 
 ## Comentarios (también en la tarea «instagram-nexa-comentarios», 20:30)
 - Leer los comentarios de los posts de los últimos 14 días y responder los que no tengan respuesta de @nexa_app_, con `instagram_reply_to_comment`.
