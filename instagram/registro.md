@@ -15,6 +15,7 @@ Punto de partida (17-12-2026): 1 seguidor, 0 publicaciones.
 |---|---|---|---|---|---|---|
 | 17-12 | 21:00 (publicado el 18-12 a la 01:15, con retraso; como Reel normal, porque Instagram rechazó el Reel de prueba por tener pocos seguidores) | r01-videollamada-ceo | 18065219780584565 | seguridad | Videollamada falsa del CEO | INCIBE 13-01-2026 |
 | 17-12 | 18:30 (normal) | r02-ia-negocios-pequenos | 18102775535399622 | ia | 4 de cada 5 negocios pequeños no usan IA | INE 1T 2026 |
+| 18-12 | 21:00 (como Reel normal, por la nota de abajo; vídeo en nexa-media@aceff66) | r04-cuota-autonomos-2027 | 17916969093568727 | ayudas | Cuotas de autónomos 2027: tramos y tarifa plana de 80 € iguales, MEI del 0,9 al 1 %, base mínima de societarios 1.424,40 → 1.500,33 € | Real Decreto-ley 46/2026 (BOE 16-12-2026), Cuatrecasas, El Derecho |
 
 Si hay Reels «pendiente» y ya existe C:\Nexa\nexa-media, publicarlos primero (uno por franja) en lugar de crear uno nuevo.
 
