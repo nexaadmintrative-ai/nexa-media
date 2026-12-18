@@ -52,6 +52,21 @@ export const reels = [
       'Ya está en el BOE: en 2027 los autónomos pagarán la misma cuota que en 2026. Los 15 tramos se mantienen y la tarifa plana sigue en 80 € al mes.\n\nPara la mayoría, lo único que sube es el MEI, del 0,9 % al 1 %: con una base de 1.500 €, 1,50 € más al mes. Los autónomos societarios sí notan más la subida: su base mínima pasa de 1.424,40 € a 1.500,33 €.\n\nFuente: Real Decreto-ley 46/2026 (BOE de 16-12-2026). Pendiente de convalidación en el Congreso el 22-12.\n\n¿Eres autónomo societario? Comenta «SÍ» o «NO».\n\nNexa te avisa de los cambios que afectan a tu negocio. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #cuotaautonomos #seguridadsocial #tarifaplana #emprendedores',
   },
   {
+    // Prueba del formato rápido (18-12): mismos datos que r04, ya publicado. NO publicar.
+    slug: 'prueba-ritmo-cuota',
+    pilar: 'ayudas',
+    etq: 'BOE · 16-12-2026',
+    gancho: 'Tu cuota de autónomo en 2027: <span class="res">casi igual.</span>',
+    voz: 'Tu cuota de autónomo en 2027 casi no cambia. Pero algo sube.',
+    puntos: [
+      { num: '15', titulo: 'tramos: los mismos que en 2026.', fuente: 'Fuente: Real Decreto-ley 46/2026, BOE 16-12-2026.', voz: 'Los quince tramos se quedan igual.' },
+      { cifra: 1, dec: 0, unidad: ' %', titulo: 'de MEI. Antes, 0,9&nbsp;%.', voz: 'Lo que sube es el MEI, al uno por ciento. Euro y medio más al mes.' },
+      { cifra: 80, dec: 0, unidad: ' €', titulo: 'de tarifa plana. Igual.', voz: 'Y la tarifa plana sigue en ochenta euros.' },
+    ],
+    cierre: { titulo: 'Envíaselo a tu gestor.', voz: 'Envíaselo a tu gestor. Y sigue a Nexa para no llegar tarde.', aviso: { seccion: 'Ayudas · Cambios', nota: 'Te afecta desde el 1-01', titulo: 'Cuotas de autónomos 2027: lo que cambia en tu recibo', boton: 'Ver qué hacer' } },
+    caption: '',
+  },
+  {
     // Esborrany per a la col·laboració amb @canal_empresa (no publicar fins que acceptin).
     slug: 'r03-ia-microempreses-cat',
     pilar: 'ia',
