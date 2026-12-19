@@ -17,6 +17,7 @@ Punto de partida (17-12-2026): 1 seguidor, 0 publicaciones.
 | 17-12 | 21:00 (publicado el 18-12 a la 01:15, con retraso; como Reel normal, porque Instagram rechazó el Reel de prueba por tener pocos seguidores) | r01-videollamada-ceo | 18065219780584565 | seguridad | Videollamada falsa del CEO | INCIBE 13-01-2026 |
 | 17-12 | 18:30 (normal) | r02-ia-negocios-pequenos | 18102775535399622 | ia | 4 de cada 5 negocios pequeños no usan IA | INE 1T 2026 |
 | 18-12 | 21:00 (como Reel normal, por la nota de abajo; vídeo en nexa-media@aceff66) | r04-cuota-autonomos-2027 | 17916969093568727 | ayudas | Cuotas de autónomos 2027: tramos y tarifa plana de 80 € iguales, MEI del 0,9 al 1 %, base mínima de societarios 1.424,40 → 1.500,33 € | Real Decreto-ley 46/2026 (BOE 16-12-2026), Cuatrecasas, El Derecho |
+| 19-12 | 14:00 (sale a las 14:10, Metricool; vídeo en nexa-media@aa5f21b, 15,3 s, voz de Lydia) | r05-bono-ia-aun-no | plannerUrl: https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=-4881563476919957185 (id 475840991) | ia | Bono IA de 600 M€: hoy no se puede pedir; 25.000 empresas, piloto y convocatoria en 2027, desconfiar de quien cobre por «reservarlo» | Plan IA360, La Moncloa (20-09-2026); búsqueda 19-12 (TeamSystem, Economist & Jurist): sin bases ni convocatoria |
 
 Si hay Reels «pendiente» y ya existe C:\Nexa\nexa-media, publicarlos primero (uno por franja) en lugar de crear uno nuevo.
 
@@ -28,6 +29,7 @@ Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Fa
 | Fecha | Franja | Slug | Tipo | N.º del mes | plannerUrl o error |
 |---|---|---|---|---|---|
 | 19-12 | 12:30 (sale a las 12:41) | 05-bono-ia-600-millones | carrusel (8 imágenes) | 1/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=8976161028582033700 |
+| 19-12 | 14:00 (sale a las 14:10) | r05-bono-ia-aun-no | Reel | 2/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=-4881563476919957185 |
 
 ## Métricas
 | Fecha de medición | Seguidores | Notas |
