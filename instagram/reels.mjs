@@ -89,4 +89,19 @@ export const reels = [
     caption:
       "Segons l'INE, només el 21,4 % de les empreses de menys de 10 treballadors fa servir IA. A les de 50 a 249, el 48,9 %.\n\nQuatre maneres de començar avui, sense coneixements tècnics: respondre ressenyes, preparar pressupostos, fer fotos de producte i entendre ajudes i normatives.\n\nJa fas servir IA al teu negoci? Comenta «SÍ» o «NO».\n\n#intelligenciaartificial #autonoms #pimes #emprenedoria #empresa #catala",
   },
+  {
+    slug: 'r05-bono-ia-aun-no',
+    pilar: 'ia',
+    etq: 'Plan IA360 · Gobierno',
+    gancho: '600&nbsp;M€ en bonos de IA. <span class="res">Hoy no puedes pedirlos.</span>',
+    voz: 'Seiscientos millones para IA. Y hoy no puedes pedirlos.',
+    puntos: [
+      { cifra: 25000, dec: 0, unidad: '', titulo: 'empresas: el objetivo del bono.', fuente: 'Fuente: Plan IA360, La Moncloa (20-09-2026).', voz: 'El plan quiere llegar a veinticinco mil empresas.' },
+      { num: '2', titulo: 'Piloto y convocatoria: en 2027.', voz: 'Primero un piloto. La convocatoria, en 2027.' },
+      { cifra: 0, dec: 0, unidad: '&nbsp;€', titulo: 'por «reservarlo». Desconfía.', voz: 'Si alguien te cobra por reservarlo, desconfía.' },
+    ],
+    cierre: { titulo: 'Guárdalo para 2027.', voz: 'Guárdalo. Y sigue a Nexa para no llegar tarde.', aviso: { seccion: 'IA · Ayudas', nota: 'Así te llegará', titulo: 'Bono IA: abre el plazo de solicitud', boton: 'Ver el paso a paso' } },
+    caption:
+      'Hay 600 millones para bonos de IA… y hoy no puedes pedir ni un euro.\n\nEl Plan IA360 del Gobierno prevé un bono para que 25.000 empresas integren la inteligencia artificial. Primero habrá un piloto en el primer semestre de 2027 y la convocatoria general está prevista antes de que acabe 2027. A 19 de diciembre no hay bases ni convocatoria publicadas.\n\nSi alguien te cobra por «reservarte» el bono, desconfía: el anuncio no da derecho a ninguna ayuda.\n\nFuente: Plan IA360, La Moncloa.\n\n¿Lo pedirás cuando salga? Comenta SÍ o NO.\n\nNexa te avisa cuando abra el plazo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #inteligenciaartificial #bonoia #ayudas #digitalizacion',
+  },
 ];
