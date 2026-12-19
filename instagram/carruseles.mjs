@@ -60,6 +60,22 @@ export const carruseles = [
       'Tu cuota de autónomo cambia el 1 de enero de 2027.\n\nEl BOE publicó el 16 de diciembre el Real Decreto-ley 46/2026: se mantienen los mismos tramos de 2026, pero el MEI sube del 0,9 % al 1 % y el tipo total pasa del 31,5 % al 31,6 %.\n\nEn la práctica, el recibo sube entre unos 0,65 € y 5,10 € al mes según tu base. Las cuotas mínimas van de 206,53 € a 609,28 € y la tarifa de 80 € para quien empieza se mantiene. No hace falta ningún trámite.\n\n¿Cotizas por la base mínima? Responde SÍ o NO.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #seguridadsocial #cuotaautonomos #emprendedores #gestoria',
   },
   {
+    slug: '05-bono-ia-600-millones',
+    pilar: 'ia',
+    diapos: [
+      { tipo: 'portada', etq: 'Plan IA360 · Gobierno', titulo: 'Bono IA de 600&nbsp;M€: <span class="res">aún no se pide.</span>', texto: 'Qué se sabe, qué cubrirá y cómo prepararte sin pagar a nadie.' },
+      { tipo: 'punto', etq: 'Lo que dice el plan', titulo: '600&nbsp;M€ para 25.000 empresas.', texto: 'Financiará servicios y soluciones de IA de empresas tecnológicas europeas. No pagará la simple suscripción a licencias.', fuente: 'Fuente: Plan IA360, La Moncloa (20-09-2026).' },
+      { tipo: 'lista', etq: 'Calendario previsto', titulo: 'Así están las fechas:', items: ['Finales de 2026: piloto de la Red Neurona con 100 pymes en 2 comunidades', '2027: la red llega a 10 comunidades y 5.000 empresas', '1.er semestre de 2027: piloto controlado del bono', 'Antes de acabar 2027: convocatoria general'], fuente: 'Fuente: Plan IA360, La Moncloa (20-09-2026).' },
+      { tipo: 'punto', num: '1', titulo: 'Hoy no hay convocatoria', texto: 'A 19 de diciembre no se han publicado las bases. Desconfía de quien te cobre por «reservarte» el bono: el anuncio no da derecho a ninguna ayuda.' },
+      { tipo: 'punto', num: '2', titulo: 'Elige el proceso que más tiempo te quita', texto: 'Presupuestos, reservas, facturas o atención al cliente. El bono pagará soluciones integradas en tu día a día, no licencias sueltas.' },
+      { tipo: 'punto', num: '3', titulo: 'Prueba la IA ya, con versiones gratuitas', texto: 'Así sabrás qué necesitas de verdad cuando salga la convocatoria y podrás comparar ofertas con criterio.' },
+      { tipo: 'punto', num: '4', titulo: 'Ponte al corriente con Hacienda y la Seguridad Social', texto: 'Es un requisito habitual de las ayudas públicas. Si tienes algo pendiente, mejor resolverlo antes de 2027.' },
+      { tipo: 'cta', titulo: 'Guárdalo y <span class="res">te avisamos cuando salga.</span>', texto: 'Nexa te avisa de las ayudas de IA para tu sector, con fechas exactas.', aviso: { seccion: 'IA · Ayudas', nota: 'Así te llegará', titulo: 'Bono IA: abre el plazo de solicitud', boton: 'Ver el paso a paso' }, boton: 'Beta gratuita · enlace en la biografía' },
+    ],
+    caption:
+      'El bono de IA de 600 millones todavía no se puede pedir.\n\nEl Plan IA360 del Gobierno prevé un bono para que 25.000 empresas integren la inteligencia artificial: financiará servicios y soluciones de empresas tecnológicas europeas, no la simple suscripción a licencias. El calendario: piloto controlado en el primer semestre de 2027 y convocatoria general antes de que acabe 2027.\n\nA 19 de diciembre no hay bases publicadas. Si alguien te cobra por «reservarte» el bono, desconfía. Lo útil ahora es elegir qué proceso de tu negocio quieres mejorar y probar la IA con versiones gratuitas.\n\n¿Pedirás el bono cuando salga? Responde SÍ o NO.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #inteligenciaartificial #bonoia #ayudas #digitalizacion',
+  },
+  {
     // Esborrany per a la col·laboració amb @canal_empresa. No publicar fins que acceptin.
     slug: 'c01-ia-microempreses-cat',
     pilar: 'ia',
