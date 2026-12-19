@@ -9,6 +9,7 @@ Punto de partida (17-12-2026): 1 seguidor, 0 publicaciones.
 | 17-12 | 02-ia-microempresas | 18137849206686594 | ia | Solo 1 de cada 5 negocios pequeños usa IA; 4 usos | INE 1T 2026 |
 | 17-12 | 03-fraude-ceo | 18142757926649475 | seguridad | Fraude del CEO por Teams; protocolo en 3 pasos | INCIBE, caso real 13-01-2026 |
 | 18-12 (21:10, con retraso; tarea de las 12:30) | 04-cuota-autonomos-2027 | 18000854955117466 (historia 18121810907025987) | ayudas | Cuota de autónomos 2027: tramos prorrogados, MEI 0,9 → 1 %, subida 0,65-5,10 €/mes | RDL 46/2026, BOE 16-12-2026 (Autónomos y Emprendedor, 16-12); OKDiario 21-11-2026 (estimación de la subida) |
+| 19-12 (12:41, programado con Metricool) | 05-bono-ia-600-millones | plannerUrl: https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=8976161028582033700 (id 475759028; imágenes en nexa-media@ad7341d) | ia | Bono IA de 600 M€ del Plan IA360: aún no se puede pedir; calendario (piloto Red Neurona 100 pymes a finales de 2026, piloto del bono 1.er semestre de 2027, convocatoria antes de acabar 2027) y 4 pasos para prepararse | Plan IA360, La Moncloa (PDF 20-09-2026); análisis del 12-12-2026 que confirma que no hay bases ni convocatoria. Nota: no se encontró ninguna novedad de IA verificable de los últimos 7 días (WebFetch a INCIBE, Moncloa y prensa bloqueado por la red de la sesión; solo WebSearch) |
 
 ## Reels
 | Fecha | Franja | Slug | media_id | Pilar | Tema | Fuentes |
@@ -26,6 +27,7 @@ Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Fa
 
 | Fecha | Franja | Slug | Tipo | N.º del mes | plannerUrl o error |
 |---|---|---|---|---|---|
+| 19-12 | 12:30 (sale a las 12:41) | 05-bono-ia-600-millones | carrusel (8 imágenes) | 1/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=8976161028582033700 |
 
 ## Métricas
 | Fecha de medición | Seguidores | Notas |
@@ -35,6 +37,7 @@ Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Fa
 | 18-12 (21:15) | 1 | Alcance / guardados / compartidos / me gusta / comentarios: 01-que-es-nexa 2/0/0/0/0 · 02-ia-microempresas 2/1/0/1/0 · 03-fraude-ceo 2/0/0/0/0 · r01 5/0/0/0/0 · r02 3/0/0/1/0. 0 comentarios pendientes. Datos de Windsor en caché (el plan no permite refrescar al momento). |
 | 18-12 (21:06) | 1 | Tarea de comentarios: 0 respondidos (los 5 posts de los últimos 14 días tienen 0 comentarios); 0 ocultados. Ojo: la caché de Windsor tenía unas 20 h y el plan no permite refrescarla, así que los posts publicados hoy podrían no aparecer todavía |
 | 18-12 (21:25) | 1 | Tarea de comentarios: 0 respondidos (los 5 posts que ve Windsor tienen 0 comentarios); 0 ocultados. La caché de Windsor de los posts tiene unas 20 h y el plan no permite refrescarla: el carrusel 04 y el Reel r04 de hoy aún no aparecen, se revisarán en la próxima pasada |
+| 19-12 (12:42, Metricool) | 3 | Alcance / guardados / compartidos / me gusta / comentarios. Posts del feed: 01-que-es-nexa 2/0/0/0/0 · 02-ia-microempresas 2/1/0/1/0 · 03-fraude-ceo 2/0/0/0/0 · 04-cuota-autonomos-2027 2/0/0/0/0. Reels: r01 5/0/0/0/0 · r02 3/0/0/1/0 · **r04-cuota-autonomos-2027 85/1/0/1/0** (el mejor con diferencia: Reel rápido con cifra de la cuota). Metricool también muestra un post del feed del 18-12 que no está en este registro: el carrusel en catalán c01-ia-microempreses-cat (en colaboración con @canal_empresa) 11/0/0/1/0, y un post del 16-12 sobre Verifactu («Verifactu cambia en 2028!») 1/0/0/1/0, publicados fuera de las tareas. |
 
 ## Conclusiones semanales
 (Se rellena los domingos.)
