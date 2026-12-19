@@ -104,4 +104,19 @@ export const reels = [
     caption:
       'Hay 600 millones para bonos de IA… y hoy no puedes pedir ni un euro.\n\nEl Plan IA360 del Gobierno prevé un bono para que 25.000 empresas integren la inteligencia artificial. Primero habrá un piloto en el primer semestre de 2027 y la convocatoria general está prevista antes de que acabe 2027. A 19 de diciembre no hay bases ni convocatoria publicadas.\n\nSi alguien te cobra por «reservarte» el bono, desconfía: el anuncio no da derecho a ninguna ayuda.\n\nFuente: Plan IA360, La Moncloa.\n\n¿Lo pedirás cuando salga? Comenta SÍ o NO.\n\nNexa te avisa cuando abra el plazo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #inteligenciaartificial #bonoia #ayudas #digitalizacion',
   },
+  {
+    slug: 'r06-voz-clonada-pago',
+    pilar: 'seguridad',
+    etq: 'Aviso AEPD · 19-12-2026',
+    gancho: 'Esa voz que te pide un pago <span class="res">puede ser IA.</span>',
+    voz: 'Esa voz que te pide un pago urgente puede ser IA.',
+    puntos: [
+      { num: '1', titulo: 'Cuelga y llama tú.', fuente: 'Fuente: AEPD, consejos de Navidad (19-12-2026).', voz: 'Cuelga y llama tú al número de siempre.' },
+      { num: '2', titulo: 'Una palabra clave para pagos.', fuente: 'Fuente: Autoridad Bancaria Europea (EBA).', voz: 'Acordad una palabra clave para los pagos.' },
+      { cifra: 0, dec: 0, unidad: '&nbsp;€', titulo: 'sin confirmar por otro canal.', voz: 'Y ni un euro sin confirmarlo por otro canal.' },
+    ],
+    cierre: { titulo: 'Envíaselo a quien paga.', voz: 'Envíaselo a quien hace los pagos. Y sigue a Nexa para no llegar tarde.', aviso: { seccion: 'Seguridad · Urgente', nota: 'Aviso al momento', titulo: 'Estafas con voz clonada contra negocios', boton: 'Qué hacer ahora' } },
+    caption:
+      'La voz de tu socio, de tu proveedor o de tu jefe pidiendo un pago urgente… puede estar hecha con IA.\n\nLa Agencia Española de Protección de Datos lo recuerda hoy en sus consejos de Navidad: la IA puede imitar voces, así que confirma cualquier petición de dinero por otro canal antes de pagar.\n\nTres reglas para tu negocio:\n1. Cuelga y llama tú al número que ya tenías.\n2. Acordad una palabra clave para autorizar pagos (la Autoridad Bancaria Europea aconseja una «palabra de seguridad» para confirmar quién llama).\n3. Ni un euro sin confirmarlo por otro canal.\n\nFuentes: AEPD (19-12-2026) y EBA.\n\n¿Tenéis palabra clave en tu negocio? Comenta SÍ o NO.\n\nNexa te avisa de las estafas que circulan contra negocios como el tuyo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #inteligenciaartificial #fraude',
+  },
 ];
