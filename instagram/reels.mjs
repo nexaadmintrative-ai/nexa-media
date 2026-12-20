@@ -119,4 +119,19 @@ export const reels = [
     caption:
       'La voz de tu socio, de tu proveedor o de tu jefe pidiendo un pago urgente… puede estar hecha con IA.\n\nLa Agencia Española de Protección de Datos lo recuerda hoy en sus consejos de Navidad: la IA puede imitar voces, así que confirma cualquier petición de dinero por otro canal antes de pagar.\n\nTres reglas para tu negocio:\n1. Cuelga y llama tú al número que ya tenías.\n2. Acordad una palabra clave para autorizar pagos (la Autoridad Bancaria Europea aconseja una «palabra de seguridad» para confirmar quién llama).\n3. Ni un euro sin confirmarlo por otro canal.\n\nFuentes: AEPD (19-12-2026) y EBA.\n\n¿Tenéis palabra clave en tu negocio? Comenta SÍ o NO.\n\nNexa te avisa de las estafas que circulan contra negocios como el tuyo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #inteligenciaartificial #fraude',
   },
+  {
+    slug: 'r07-gls-sms-falsos',
+    pilar: 'seguridad',
+    etq: 'Brecha GLS Spain · 19-12-2026',
+    gancho: 'Datos de clientes de GLS, <span class="res">robados.</span>',
+    voz: 'Han robado datos de clientes de GLS. Atento.',
+    puntos: [
+      { num: '1', titulo: 'Avisos de entrega falsos.', fuente: 'Fuente: comunicado de GLS Spain (19-12-2026).', voz: 'Llegarán avisos falsos de entrega pidiendo pagar.' },
+      { num: '2', titulo: 'Mira siempre el remitente.', fuente: 'Fuente: GLS Spain, consejos de seguridad.', voz: 'Mira el remitente: solo dominios oficiales de GLS.' },
+      { num: '3', titulo: 'Avisa hoy a tus clientes.', voz: 'Avisa hoy: tú nunca pides pagos por SMS.' },
+    ],
+    cierre: { titulo: 'Envíaselo a quien hace tus envíos.', voz: 'Envíaselo a quien hace los envíos. Y sigue a Nexa.', aviso: { seccion: 'Seguridad · Urgente', nota: 'Aviso al momento', titulo: 'Brecha en GLS: qué hacer si envías con ellos', boton: 'Qué hacer ahora' } },
+    caption:
+      'Han robado datos de clientes de GLS. Lo siguiente son los avisos de entrega falsos.\n\nGLS Spain ha comunicado un acceso no autorizado a su extranet, la plataforma con la que muchas empresas gestionan sus envíos: se copiaron nombres, direcciones, correos y teléfonos de parte de proveedores y destinatarios. Lo ha notificado a la AEPD y advierte de posibles intentos de fraude por mensaje o llamada.\n\nTres cosas que puedes hacer hoy:\n1. Desconfía de cualquier SMS o correo que pida pagar unos euros para entregar un paquete.\n2. Mira el remitente: GLS recuerda que sus correos llegan de gls-spain.es o gls-spain.com.\n3. Avisa a tus clientes de que tú nunca les pedirás pagar por SMS.\n\nFuentes: comunicado de GLS Spain (19-12-2026, recogido por Público, elDiario.es y Mundiario) y consejos de seguridad de GLS Spain.\n\n¿Has recibido ya algún aviso de entrega raro? Comenta SÍ o NO.\n\nNexa te avisa de las brechas y estafas que afectan a negocios como el tuyo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #ecommerce #tiendaonline',
+  },
 ];
