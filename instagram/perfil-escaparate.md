@@ -43,4 +43,8 @@ Cómo se hace:
 2. En el perfil, pulsa «+ Nueva» (debajo de la biografía), elige las historias, ponle el nombre y, en «Editar portada», elige la imagen de la portada desde la galería.
 3. Las portadas se descargan en el móvil desde los enlaces de abajo (mantén pulsada la imagen → Guardar).
 
-Portadas (enlaces al final del documento, se rellenan al subirlas al repositorio).
+Portadas para descargar:
+- Ayudas: https://cdn.jsdelivr.net/gh/nexaadmintrative-ai/nexa-media@4316b5e/instagram/perfil/destacada-ayudas.jpg
+- Seguridad: https://cdn.jsdelivr.net/gh/nexaadmintrative-ai/nexa-media@4316b5e/instagram/perfil/destacada-seguridad.jpg
+- IA: https://cdn.jsdelivr.net/gh/nexaadmintrative-ai/nexa-media@4316b5e/instagram/perfil/destacada-ia.jpg
+- Cómo funciona: https://cdn.jsdelivr.net/gh/nexaadmintrative-ai/nexa-media@4316b5e/instagram/perfil/destacada-como-funciona.jpg
