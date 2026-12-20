@@ -86,7 +86,7 @@ const nEsc = reel.puntos.length + 2;
 if (voz) {
   for (let k = 0; k < nEsc; k++) {
     const ini = k === 0 ? 0 : VOZ_INI + voz.inicios[k] - 0.06;
-    const fin = k < nEsc - 1 ? VOZ_INI + voz.inicios[k + 1] - 0.06 : VOZ_INI + voz.dur + 1.1;
+    const fin = k < nEsc - 1 ? VOZ_INI + voz.inicios[k + 1] - 0.06 : VOZ_INI + voz.dur + (reel.bucle ? 0.2 : 1.1);
     escenas.push({ k, ini, fin });
   }
 } else {
@@ -137,13 +137,28 @@ const htmlEscena = (e) => {
       : `<div class="num a golpe" data-d="0">${pt.num ?? e.i + 1}</div>`;
     return `${abre}${grande}<h2 class="a" data-d="0.08">${pt.titulo}</h2>
       ${pt.texto ? `<p class="a" data-d="0.2">${pt.texto}</p>` : ''}
+      ${pt.visual ? htmlVisual(pt.visual) : ''}
       ${pt.fuente ? `<div class="fuente a" data-d="0.3">${pt.fuente}</div>` : ''}</div></div>`;
   }
   const c = reel.cierre;
   return `${abre}<h2 class="a" data-d="0">${c.titulo}</h2>
     <div class="aviso a golpe" data-d="0.12"><div class="s"><span>${c.aviso.seccion}</span><em>${c.aviso.nota}</em></div><h3>${c.aviso.titulo}</h3><span class="b">${c.aviso.boton}</span></div>
-    <div class="boton a" data-d="0.3">${reel.boton || 'Sigue a @nexa_app_ para no llegar tarde'}</div></div></div>`;
+    ${reel.palabra
+      ? `<div class="palabra a golpe" data-d="0.3"><span>Comenta</span><b>${reel.palabra}</b><em>${reel.regalo || 'y te envío el paso a paso'}</em></div>`
+      : reel.bucle ? '' : `<div class="boton a" data-d="0.3">${reel.boton || 'Sigue a @nexa_app_ para no llegar tarde'}</div>`}</div></div>`;
 };
+
+// Prueba visual: una tarjeta blanca (como el aviso de Nexa) con algo real que mirar
+//  comparar: { etiqueta, antes: {año, valor}, ahora: {año, valor}, diferencia } → antes tachado, ahora en grande
+//  mensaje:  { remitente, texto } → SMS en una burbuja, con el sello EJEMPLO (nunca un mensaje real inventado)
+function htmlVisual(v) {
+  if (v.tipo === 'mensaje') {
+    return `<div class="visual sms a golpe" data-d="0.18"><div class="s"><span>${v.remitente}</span><em>Ejemplo</em></div><div class="burbuja">${v.texto}</div></div>`;
+  }
+  return `<div class="visual a golpe" data-d="0.18"><div class="s"><span>${v.etiqueta}</span>${v.diferencia ? `<em>${v.diferencia}</em>` : ''}</div>
+    <div class="fila antes"><b>${v.antes.año}</b><span>${v.antes.valor}</span></div>
+    <div class="fila ahora a" data-d="0.45"><b>${v.ahora.año}</b><span>${v.ahora.valor}</span></div></div>`;
+}
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;800&display=swap');
@@ -177,6 +192,19 @@ p{font-size:46px;line-height:1.3;margin-top:30px;opacity:.85;font-weight:500}
 .aviso .s em{font-style:normal;background:#ecfdf3;color:#067647;padding:8px 16px;border-radius:999px;letter-spacing:0;white-space:nowrap}
 .aviso h3{font-family:'Archivo Black';font-size:48px;line-height:1.12;margin-top:20px}
 .aviso .b{margin-top:26px;display:inline-block;background:#1d64d8;color:#fff;font-weight:800;font-size:32px;padding:18px 30px;border-radius:14px}
+.visual{margin-top:40px;background:#fff;color:#0b1b2e;border-radius:32px;padding:34px 44px;box-shadow:0 40px 90px -30px #000;transform-origin:30% 50%}
+.visual .s{display:flex;justify-content:space-between;align-items:center;font-size:25px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:${p.oscuro};gap:16px}
+.visual .s em{font-style:normal;background:${p.claro}44;color:${p.oscuro};padding:8px 18px;border-radius:999px;letter-spacing:0;white-space:nowrap;font-size:32px}
+.visual .fila{display:flex;align-items:baseline;gap:28px;margin-top:18px}
+.visual .fila b{font-size:30px;font-weight:800;opacity:.5;width:90px}
+.visual .fila span{font-family:'Archivo Black';font-size:76px;letter-spacing:-1px}
+.visual .antes span{opacity:.4;text-decoration:line-through;text-decoration-thickness:6px;font-size:56px}
+.visual .ahora span{color:${p.oscuro}}
+.visual.sms .burbuja{margin-top:20px;background:#eef2f6;border-radius:28px 28px 28px 8px;padding:26px 30px;font-size:38px;line-height:1.3;font-weight:500}
+.palabra{margin-top:44px;align-self:flex-start;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 20px;background:${p.claro};color:#0b1b2e;border-radius:36px;padding:26px 44px 30px;max-width:100%}
+.palabra span{font-weight:800;font-size:44px}
+.palabra b{font-family:'Archivo Black';font-size:84px;letter-spacing:-1px;line-height:1.05}
+.palabra em{flex-basis:100%;font-style:normal;font-weight:700;font-size:36px;opacity:.8;margin-top:6px}
 .boton{margin-top:44px;align-self:flex-start;background:${p.claro};color:#0b1b2e;font-weight:800;font-size:38px;padding:26px 40px;border-radius:999px}
 #subs{position:absolute;left:80px;right:140px;top:1290px;height:240px;display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px 22px;z-index:6;
   font-family:'Archivo Black';font-size:72px;line-height:1.08;letter-spacing:-1px}
@@ -191,6 +219,7 @@ ${escenas.map(htmlEscena).join('\n')}
 <div id="subs"></div><div id="destello"></div>
 </div><script>
 window.DURACION = ${DURACION};
+window.GANCHO_LISTO = ${reel.bucle ? 'true' : 'false'};
 const GRUPOS = ${JSON.stringify(grupos)};
 const PULSOS = GRUPOS.flatMap((g) => g.w.map((w) => w.s));
 const CORTES = ${JSON.stringify(escenas.slice(1).map((e) => e.ini))};
@@ -213,7 +242,8 @@ function pintar(t) {
   document.getElementById('icono').style.transform = 'rotate(' + (t * 10) + 'deg) scale(' + (1 + 0.04 * pulso) + ')';
   // Golpe de cámara en cada corte: acercamiento rápido que se suelta + destello del color del pilar
   const golpe = corte >= 0 && corte < 0.35 ? Math.exp(-corte * 12) : 0;
-  document.getElementById('camara').style.transform = 'scale(' + (1 + 0.05 * golpe + 0.008 * Math.sin(t * 1.3)) + ') rotate(' + (golpe * 0.6) + 'deg)';
+  const empuje = window.GANCHO_LISTO ? 0.07 * Math.exp(-t * 2.2) : 0; // la cámara se acerca de golpe al empezar
+  document.getElementById('camara').style.transform = 'scale(' + (1 + empuje + 0.05 * golpe + 0.008 * Math.sin(t * 1.3)) + ') rotate(' + (golpe * 0.6) + 'deg)';
   document.getElementById('destello').style.opacity = corte >= 0 && corte < 0.2 ? 0.16 * (1 - corte / 0.2) : 0;
   for (const e of escs) {
     const ini = +e.dataset.ini, fin = +e.dataset.fin, ultima = e === escs[escs.length - 1];
@@ -227,9 +257,10 @@ function pintar(t) {
     e.style.transform = 'translateX(' + ((1 - salida) * -90) + 'px) scale(' + (1.1 - 0.1 * ent) + ')';
     e.style.filter = ent < 1 ? 'blur(' + ((1 - ent) * 10) + 'px)' : 'none';
     e.querySelector('.zoom').style.transform = 'scale(' + (1 + loc * 0.012) + ')';
+    const locA = ini === 0 && window.GANCHO_LISTO ? loc + 2 : loc; // gancho ya completo desde el primer fotograma
     for (const a of e.querySelectorAll('[data-d]')) {
       const w = a.classList.contains('w');
-      const k = lim((loc - +a.dataset.d) / (w ? 0.2 : 0.28));
+      const k = lim((locA - +a.dataset.d) / (w ? 0.2 : 0.28));
       let tr = w ? 'translateY(' + ((1 - sale(k)) * 60) + 'px) scale(' + (0.8 + 0.2 * rebota(k)) + ')' : 'translateY(' + ((1 - sale(k)) * 40) + 'px)';
       if (a.classList.contains('golpe')) tr += ' scale(' + (0.6 + 0.4 * rebota(k)) + ')';
       a.style.opacity = sale(k);

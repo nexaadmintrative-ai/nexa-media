@@ -113,3 +113,48 @@ Hola, equip de Barcelona Activa. Som Nexa, una eina que avisa autònoms i petite
 Us volem proposar una publicació en col·laboració: un carrusel pràctic sobre quatre usos de la IA per a petits negocis de Barcelona, pensat per a la vostra comunitat. Nosaltres el dissenyem i el redactem; vosaltres el reviseu abans de publicar-lo i apareix als dos perfils. Sense cost i sense compromís.
 
 Si us interessa, us enviem un esborrany aquesta setmana. Gràcies.
+
+---
+
+# Tanda del 20-12-2026: un Reel conjunto antes del 31-12 (opción 6 del análisis)
+
+Por qué Reel y no carrusel: nuestros Reels llegan a decenas de personas y los carruseles a 2-3; y en el sector lo que más funciona es el dinero concreto. Cuentas elegidas: entre 5.000 y 50.000 seguidores, activas y que ya han aceptado publicaciones en colaboración (ver colaboraciones.md). **Si a alguna ya le enviaste el mensaje del 18-12, no le envíes este:** espera su respuesta.
+
+Los envía el usuario desde @nexa_app_, uno por cuenta, sin insistir. Al enviarlo, apunta la fecha en «Seguimiento» de colaboraciones.md. Si una cuenta acepta, pide a Claude el Reel conjunto: lo prepara con el guion de abajo (revisando antes las cifras) y lo publicas desde la aplicación con «Etiquetar personas → Invitar a colaborador», porque Metricool no añade colaboradores.
+
+## A. @ajegranada · @murcia.emprendedora · @ajevalencia (castellano)
+Hola, equipo de [nombre]. Somos Nexa (@nexa_app_), una herramienta que avisa a autónomos y pequeñas empresas de las ayudas, los cambios y las estafas que les afectan.
+
+Os proponemos un Reel conjunto antes del 31 de diciembre: «Lo que cambia en la cuota de autónomos en 2027», de unos 15 segundos y con las cifras del BOE. Nosotros lo hacemos entero; vosotros lo revisáis antes de publicarlo y sale en los dos perfiles como colaboración. Sin coste y sin compromiso.
+
+Si os encaja, os enviamos el borrador mañana mismo. Gracias.
+
+## B. @women_power.es (castellano)
+Hola, equipo de Women Power. Somos Nexa (@nexa_app_), una herramienta que avisa a autónomas y pequeñas empresas de las ayudas, los cambios y las estafas que les afectan.
+
+Os proponemos un Reel conjunto antes del 31 de diciembre: «Lo que cambia en la cuota de autónomas en 2027», de unos 15 segundos y con las cifras del BOE. Nosotras lo hacemos entero; vosotras lo revisáis antes de publicarlo y sale en los dos perfiles como colaboración. Sin coste y sin compromiso.
+
+Si os encaja, os enviamos el borrador mañana mismo. Gracias.
+
+## C. @lagelidense_coworking (catalán)
+Hola, equip de La Gelidense. Som Nexa (@nexa_app_), una eina que avisa autònoms i petites empreses dels ajuts, els canvis i les estafes que els afecten.
+
+Us proposem un Reel conjunt abans del 31 de desembre: «Què canvia en la quota d'autònoms el 2027», d'uns 15 segons i amb les xifres del BOE. Nosaltres el fem sencer; vosaltres el reviseu abans de publicar-lo i surt als dos perfils com a col·laboració. Sense cost i sense compromís.
+
+Si us encaixa, us enviem l'esborrany demà mateix. Gràcies.
+
+## D. @aisummitbarcelona (castellano)
+Hola, equipo de AI Summit Barcelona. Somos Nexa (@nexa_app_), una herramienta que avisa a autónomos y pequeñas empresas de las novedades de IA, ayudas y seguridad que les afectan.
+
+Os proponemos un Reel conjunto antes del 31 de diciembre: «3 usos gratuitos de la IA que ahorran horas a un negocio pequeño», de unos 15 segundos, con herramientas que se pueden probar hoy. Nosotros lo hacemos entero; vosotros lo revisáis antes de publicarlo y sale en los dos perfiles como colaboración. Sin coste y sin compromiso.
+
+Si os encaja, os enviamos el borrador mañana mismo. Gracias.
+
+## Guion del Reel conjunto de la cuota (A, B y C)
+Datos comprobados el 18-12-2026 en el Real Decreto-ley 46/2026 (BOE del 16-12-2026). Volver a comprobarlos antes de grabar: el Congreso vota su convalidación el 22-12.
+- Gancho: «2027: lo que cambia en tu cuota de autónomo.»
+- 1: Los 15 tramos y la tarifa plana de 80 € se mantienen.
+- 2: El MEI sube del 0,9 % al 1 %.
+- 3: Societarios: la base mínima pasa de 1.424,40 € a 1.500,33 € al mes.
+- Cierre: «Comenta CUOTA y te envío lo que cambia en tu caso.» (palabra CUOTA; el mensaje explica en 3-4 líneas qué cambia para un autónomo persona física, para un societario y para quien está en tarifa plana, con la fuente y el enlace de registro con utm_campaign=cuota-colab-<cuenta>).
+- En catalán para @lagelidense_coworking (voz en castellano si ElevenLabs no tiene la voz de Lydia en catalán; los textos de pantalla, en catalán).

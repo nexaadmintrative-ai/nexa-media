@@ -1,5 +1,7 @@
 # Colaboraciones en Instagram (sin presupuesto)
 
+**Tanda del 20-12-2026 (opción 6 del análisis):** 6 cuentas de 5.000-50.000 seguidores, Reel conjunto de dinero antes del 31-12. Mensajes listos al final de mensajes-colaboracion.md; seguimiento, abajo.
+
 Formato propuesto: **publicación en colaboración** (un carrusel o Reel útil para su público, diseñado por Nexa, que aparece en los dos perfiles y suma las dos audiencias). Nexa lo diseña y lo publica con la otra cuenta como colaboradora; ellos solo aceptan la invitación.
 
 Quién envía el mensaje: el usuario, desde @nexa_app_ (Claude no puede enviar mensajes directos). Enviar primero a las cuentas que piden propuestas en su perfil o que ya conoces; un mensaje comercial no solicitado puede chocar con la LSSI. Un mensaje por cuenta, sin seguimientos insistentes.
@@ -49,6 +51,17 @@ Influencers grandes que colaboran (por ahora, solo comentar con valor en sus pos
 
 Descartadas el 18-12: @declarando, @euge_oller, @ajemalaga y @lanzadera_es (perfiles vacíos o de otra persona), @pimec_ y @aijec_ (no existen), @esdesabias y @odeecambrabcn (menos de 1.000), @infoautonomos (7.715, activa, pero sin colaboraciones visibles), @ana.ivars (sin colaboraciones visibles), @granadadigital (noticias generales, no de empresa), @ejercito_de_halcones (47 seguidores).
 
+### Cuentas pequeñas, del 20-12-2026 (requisitos: 200-500 seguidores, activas y que ya han aceptado colaboraciones de otras cuentas)
+Método: perfil abierto uno a uno en instagram.com. «Colaboraciones» = publicaciones de otra cuenta que aparecen en su perfil (ya han aceptado una invitación como colaboradoras).
+| Orden | Cuenta | Qué es | Seguidores | Idioma | Último post | Colaboraciones vistas | Idea de post conjunto |
+|---|---|---|---|---|---|---|---|
+| 17 | @starteriacoworking | Coworking nuevo de Terrassa | 302 | catalán | 20-12 | anabel.konecta, artassessors, juditsorribespascual, innteractiva, innterrassa | IA per a autònoms: 4 usos per començar |
+| 18 | @anabel.konecta | Community builder: networking y eventos para emprendedores | 239 | castellano | 16-12 | starteriacoworking, ctac_autonoms, juditsorribespascual, somosconectaformacion, luisasenjor | 3 estafas que circulan contra emprendedores y cómo pararlas |
+| 19 | @trama.world | Software de cobros para salas y festivales | 432 | castellano | 16-12 | taquillalh | Entradas y QR falsos: cómo protege una sala a su público |
+| 20 | @soy.noratool | Asistente de IA para autónomos por WhatsApp (producto cercano al nuestro) | 310 | castellano | 20-12 | rosamoyo, soy.valeria.pereyra | Novedades de IA de la semana para autónomos (ojo: puede verlo como competencia) |
+Casi en el rango: @mediaform_studio (508, productora de vídeo corporativo, activa el 17-12, colabora con ajegranada y linkedlunches) y @artassessors (164, asesoría fiscal de Terrassa, activa el 10-12, colabora con arantxa_farrando; idea: «Cuota de autónomos 2027», con su revisión).
+En el rango y activas, pero sin colaboraciones visibles: @conta_esp, @melso_ai, @oxint.ia, @joanbaldoma.ia, @arnauribalta, @mohammed.makhfi. Descartada: @citats.podcast (sin publicar desde julio; pódcast de doctorandos).
+
 Cuentas grandes (no para colaborar todavía, sí para comentar con valor en sus posts desde @nexa_app_): @taxfix_es (~12.000), @inteligencia.artificial.jon, @javadexai.
 
 ## Mensaje (el usuario lo personaliza con el nombre de la cuenta)
@@ -63,3 +76,10 @@ Cuando una cuenta acepte: apuntarlo aquí y pedir a Claude el carrusel con esa c
 ## Seguimiento
 | Cuenta | Fecha del mensaje | Respuesta | Post conjunto |
 |---|---|---|---|
+| @ajegranada | pendiente de enviar (mensaje A, tanda 20-12) | — | Reel «Cuota de autónomos 2027» |
+| @murcia.emprendedora | pendiente de enviar (mensaje A) | — | Reel «Cuota de autónomos 2027» |
+| @ajevalencia | pendiente de enviar (mensaje A) | — | Reel «Cuota de autónomos 2027» |
+| @women_power.es | pendiente de enviar (mensaje B) | — | Reel «Cuota de autónomas 2027» |
+| @lagelidense_coworking | pendiente de enviar (mensaje C) | — | Reel «Quota d'autònoms 2027» |
+| @aisummitbarcelona | pendiente de enviar (mensaje D) | — | Reel «3 usos gratuitos de la IA» |
+| @canal_empresa | 18-12 | Aceptó | Carrusel c01-ia-microempreses-cat (18-12), alcance 14 |

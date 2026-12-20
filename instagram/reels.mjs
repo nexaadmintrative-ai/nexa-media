@@ -1,6 +1,7 @@
 // Contenido de los Reels. Cada dato, comprobado el día que se escribe, con su fuente.
 // Campos: slug, pilar (ia | seguridad | ayudas | nexa), etq, gancho (html, <span class="res"> = color), sub,
-// puntos [{ cifra, dec, unidad | num, titulo, texto, fuente, t }], cierre { titulo, aviso {seccion, nota, titulo, boton} }, caption
+// puntos [{ cifra, dec, unidad | num, titulo, texto, fuente, visual, t }], cierre { titulo, voz, aviso {seccion, nota, titulo, boton} }, caption,
+// palabra (la que se comenta, p. ej. AYUDAS), regalo (lo que se envía por mensaje), mensaje (texto del mensaje con el enlace), bucle
 export const reels = [
   {
     slug: 'r01-videollamada-ceo',
@@ -64,6 +65,25 @@ export const reels = [
       { cifra: 80, dec: 0, unidad: ' €', titulo: 'de tarifa plana. Igual.', voz: 'Y la tarifa plana sigue en ochenta euros.' },
     ],
     cierre: { titulo: 'Envíaselo a tu gestor.', voz: 'Envíaselo a tu gestor. Y sigue a Nexa para no llegar tarde.', aviso: { seccion: 'Ayudas · Cambios', nota: 'Te afecta desde el 1-01', titulo: 'Cuotas de autónomos 2027: lo que cambia en tu recibo', boton: 'Ver qué hacer' } },
+    caption: '',
+  },
+  {
+    // Prueba del formato «viral» (20-12): gancho completo en el fotograma 0, tarjeta visual y final en bucle. NO publicar.
+    // Datos del registro (r04): Real Decreto-ley 46/2026, BOE 16-12-2026; convalidación prevista en el Congreso el 22-12.
+    slug: 'prueba-viral-societarios',
+    pilar: 'ayudas',
+    bucle: true,
+    etq: 'BOE · 16-12-2026',
+    gancho: 'Autónomo societario: en enero tu base sube <span class="res">76&nbsp;€.</span>',
+    voz: 'Si eres autónomo societario, en enero tu base mínima sube setenta y seis euros.',
+    puntos: [
+      { num: '1', titulo: 'Base mínima al mes.', fuente: 'Fuente: Real Decreto-ley 46/2026, BOE 16-12-2026.',
+        visual: { tipo: 'comparar', etiqueta: 'Societarios', diferencia: '+75,93 €', antes: { año: '2026', valor: '1.424,40 €' }, ahora: { año: '2027', valor: '1.500,33 €' } },
+        voz: 'Pasa de mil cuatrocientos veinticuatro a mil quinientos euros al mes.' },
+      { cifra: 1, dec: 0, unidad: ' %', titulo: 'de MEI. Antes, 0,9&nbsp;%.', voz: 'Y el MEI sube al uno por ciento.' },
+      { num: '22', titulo: 'de diciembre: lo vota el Congreso.', voz: 'Falta que el Congreso lo convalide el día veintidós.' },
+    ],
+    cierre: { titulo: 'Envíaselo a tu gestor.', voz: 'Envíaselo hoy a tu gestor, porque', aviso: { seccion: 'Ayudas · Cambios', nota: 'Te afecta desde el 1-01', titulo: 'Cuotas de autónomos 2027: lo que cambia en tu recibo', boton: 'Ver qué hacer' } },
     caption: '',
   },
   {
