@@ -20,6 +20,7 @@ Punto de partida (17-12-2026): 1 seguidor, 0 publicaciones.
 | 18-12 | 21:00 (como Reel normal, por la nota de abajo; vídeo en nexa-media@aceff66) | r04-cuota-autonomos-2027 | 17916969093568727 | ayudas | Cuotas de autónomos 2027: tramos y tarifa plana de 80 € iguales, MEI del 0,9 al 1 %, base mínima de societarios 1.424,40 → 1.500,33 € | Real Decreto-ley 46/2026 (BOE 16-12-2026), Cuatrecasas, El Derecho |
 | 19-12 | 14:00 (sale a las 14:10, Metricool; vídeo en nexa-media@aa5f21b, 15,3 s, voz de Lydia) | r05-bono-ia-aun-no | plannerUrl: https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=-4881563476919957185 (id 475840991) | ia | Bono IA de 600 M€: hoy no se puede pedir; 25.000 empresas, piloto y convocatoria en 2027, desconfiar de quien cobre por «reservarlo» | Plan IA360, La Moncloa (20-09-2026); búsqueda 19-12 (TeamSystem, Economist & Jurist): sin bases ni convocatoria |
 | 19-12 | 21:00 (sale a las 21:12, Metricool; vídeo en nexa-media@52b407b, 14,4 s, voz de Lydia) | r06-voz-clonada-pago | plannerUrl: https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=1176816264381811378 (id 476265722) | seguridad | Voz clonada con IA que pide un pago urgente: cuelga y llama tú, palabra clave para pagos, ni un euro sin confirmar por otro canal | AEPD, consejo del 19-12-2026 de sus 24 consejos de Navidad («la IA puede imitar voces», confirmar por otro canal); EBA, guía de fraudes con IA (palabra de seguridad) |
+| 20-12 | 14:00 (sale a las 14:13, Metricool; vídeo en nexa-media@018b266, 16,9 s, voz de Lydia) | r07-gls-sms-falsos | plannerUrl: https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=757678646140487951 (id 476976723) | seguridad | Brecha de GLS Spain (mismo tema que el carrusel 06, otro ángulo): llegarán avisos de entrega falsos; mira el remitente (solo dominios oficiales de GLS); avisa hoy a tus clientes de que nunca pides pagos por SMS | Comunicado de GLS Spain (19-12-2026) recogido por Público, elDiario.es, Mundiario y Press Digital (confirmado con WebSearch el 20-12); GLS Spain, consejos de seguridad |
 
 Si hay Reels «pendiente» y ya existe C:\Nexa\nexa-media, publicarlos primero (uno por franja) en lugar de crear uno nuevo.
 
@@ -34,6 +35,7 @@ Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Fa
 | 19-12 | 14:00 (sale a las 14:10) | r05-bono-ia-aun-no | Reel | 2/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=-4881563476919957185 |
 | 19-12 | 21:00 (sale a las 21:12) | r06-voz-clonada-pago | Reel | 3/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=1176816264381811378 |
 | 20-12 | 12:30 (sale a las 12:40) | 06-brecha-gls | carrusel (8 imágenes) | 4/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=1339246619361363545 |
+| 20-12 | 14:00 (sale a las 14:13) | r07-gls-sms-falsos | Reel | 5/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=757678646140487951 |
 
 ## Métricas
 | Fecha de medición | Seguidores | Notas |
