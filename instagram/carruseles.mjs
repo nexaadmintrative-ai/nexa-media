@@ -76,6 +76,22 @@ export const carruseles = [
       'El bono de IA de 600 millones todavía no se puede pedir.\n\nEl Plan IA360 del Gobierno prevé un bono para que 25.000 empresas integren la inteligencia artificial: financiará servicios y soluciones de empresas tecnológicas europeas, no la simple suscripción a licencias. El calendario: piloto controlado en el primer semestre de 2027 y convocatoria general antes de que acabe 2027.\n\nA 19 de diciembre no hay bases publicadas. Si alguien te cobra por «reservarte» el bono, desconfía. Lo útil ahora es elegir qué proceso de tu negocio quieres mejorar y probar la IA con versiones gratuitas.\n\n¿Pedirás el bono cuando salga? Responde SÍ o NO.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #inteligenciaartificial #bonoia #ayudas #digitalizacion',
   },
   {
+    slug: '06-brecha-gls',
+    pilar: 'seguridad',
+    diapos: [
+      { tipo: 'portada', etq: 'Seguridad · GLS Spain', titulo: '¿Envías con GLS? <span class="res">Tus clientes están en riesgo.</span>', texto: 'Robaron datos de destinatarios. Llegarán avisos de entrega falsos.' },
+      { tipo: 'punto', etq: 'Qué ha pasado', titulo: 'Acceso no autorizado a la extranet de GLS.', texto: 'Es la plataforma con la que muchas empresas gestionan sus envíos. Se copiaron nombres, direcciones, correos y teléfonos de parte de proveedores y destinatarios. GLS no ha dicho cuántos son y lo ha comunicado a la AEPD.', fuente: 'Fuente: comunicado de GLS Spain recogido por El Economista y Press Digital (19-12-2026).' },
+      { tipo: 'lista', etq: 'Señales de alerta', titulo: 'Desconfía si el mensaje:', items: ['Pide pagar unos euros para entregar el paquete', 'Llega de un dominio que no es <span style="white-space:nowrap">gls-spain.es</span> ni <span style="white-space:nowrap">gls-spain.com</span>', 'Pide contraseñas o códigos de verificación', 'Mete prisa: «hoy es el último día»'], fuente: 'Fuente: GLS Spain, consejos de seguridad.' },
+      { tipo: 'punto', num: '1', titulo: 'Cambia la contraseña de la extranet', texto: 'Si tu empresa la usa, cámbiala hoy y no repitas esa contraseña en ningún otro servicio.' },
+      { tipo: 'punto', num: '2', titulo: 'Avisa a tus clientes antes que los estafadores', texto: 'Un mensaje corto: «Nunca te pediremos pagar para recibir tu pedido. Ante la duda, pregúntanos».' },
+      { tipo: 'punto', num: '3', titulo: 'Consulta los envíos solo en la web o la app oficial', texto: 'Entra tú en la web de GLS o en la app MyGLS. Nunca desde el enlace de un SMS, un WhatsApp o un correo.' },
+      { tipo: 'punto', num: '4', titulo: 'Si alguien ha pagado, actúa rápido', texto: 'Llamar al banco cuanto antes para frenar el cargo y pedir ayuda en el 017, la línea gratuita de INCIBE.' },
+      { tipo: 'cta', titulo: 'Envíaselo a <span class="res">quien hace tus envíos.</span>', texto: 'Nexa te avisa de las brechas y estafas que afectan a negocios como el tuyo.', aviso: { seccion: 'Seguridad · Urgente', nota: 'Aviso al momento', titulo: 'Brecha en GLS: qué hacer si envías con ellos', boton: 'Qué hacer ahora' }, boton: 'Beta gratuita · enlace en la biografía' },
+    ],
+    caption:
+      '¿Envías tus pedidos con GLS? Tus clientes pueden recibir avisos de entrega falsos.\n\nGLS Spain ha comunicado un acceso no autorizado a su extranet, la plataforma con la que muchas empresas gestionan sus envíos. Se copiaron nombres, direcciones, correos y teléfonos de parte de proveedores y destinatarios. No ha dicho cuántas personas están afectadas y lo ha comunicado a la Agencia Española de Protección de Datos.\n\nEn plena campaña de Navidad, es el material perfecto para SMS y correos que piden «unos euros para entregar tu paquete». GLS recuerda que sus correos llegan de gls-spain.es o gls-spain.com y que no pide contraseñas ni códigos.\n\nLo que puedes hacer hoy: cambiar la contraseña de la extranet, avisar a tus clientes de que nunca les pedirás pagar por recibir un pedido y consultar los envíos solo en la web o la app oficial.\n\n¿Tu negocio envía con GLS? Responde SÍ o NO.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #ecommerce #estafas #tiendaonline',
+  },
+  {
     // Esborrany per a la col·laboració amb @canal_empresa. No publicar fins que acceptin.
     slug: 'c01-ia-microempreses-cat',
     pilar: 'ia',
