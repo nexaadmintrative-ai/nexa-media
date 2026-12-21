@@ -11,6 +11,7 @@ import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { historias } from './historias.mjs';
 import { CHROME, CHROME_EXTRA, claveElevenLabs } from './entorno.mjs';
+import { PERSONAJES, escenario } from './personajes.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const SALIDA = path.join(AQUI, 'reels');
@@ -94,58 +95,13 @@ const palabrasHtml = (html) => {
   return out.map((w, i) => w.replace('class="w', `data-d="${(i * 0.05).toFixed(3)}" class="w`)).join(' ');
 };
 
-// ---------- Personaje (SVG plano, colores de la marca) ----------
-const PIEL = '#f3c9a6', PELO = '#3b2417', BOCA = '#7a3326';
-const marta = `<svg viewBox="0 0 400 560" width="400" height="560">
-  <g id="cuerpo">
-    <path d="M30 560 C30 445 105 402 200 402 C295 402 370 445 370 560 Z" fill="#1d64d8"/>
-    <path d="M128 425 L272 425 L298 560 L102 560 Z" fill="#0f2740"/>
-    <path d="M150 425 L160 402 M250 425 L240 402" stroke="#0f2740" stroke-width="14" stroke-linecap="round"/>
-    <rect x="160" y="470" width="80" height="58" rx="10" fill="none" stroke="${p.claro}" stroke-width="5"/>
-    <path d="M176 470 L176 448 M192 470 L192 444 M208 470 L208 446 M224 470 L224 450" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-  </g>
-  <rect x="176" y="320" width="48" height="96" rx="22" fill="#e3ad88"/>
-  <g id="cabeza">
-    <ellipse cx="200" cy="215" rx="122" ry="132" fill="${PELO}"/>
-    <circle cx="200" cy="80" r="50" fill="${PELO}"/>
-    <ellipse cx="104" cy="242" rx="17" ry="25" fill="#e8b590"/><ellipse cx="296" cy="242" rx="17" ry="25" fill="#e8b590"/>
-    <circle cx="104" cy="272" r="6" fill="${p.claro}"/><circle cx="296" cy="272" r="6" fill="${p.claro}"/>
-    <ellipse cx="200" cy="232" rx="98" ry="112" fill="${PIEL}"/>
-    <path d="M100 222 C96 140 150 108 200 110 C262 110 304 150 300 224 C276 168 236 158 206 176 C176 156 130 170 100 222 Z" fill="${PELO}"/>
-    <circle cx="140" cy="284" r="17" fill="#ff9b8a" opacity=".35"/><circle cx="260" cy="284" r="17" fill="#ff9b8a" opacity=".35"/>
-    <g id="ojoI"><ellipse cx="162" cy="248" rx="12" ry="15" fill="#0b1b2e"/><circle cx="166" cy="243" r="4" fill="#fff"/></g>
-    <g id="ojoD"><ellipse cx="238" cy="248" rx="12" ry="15" fill="#0b1b2e"/><circle cx="242" cy="243" r="4" fill="#fff"/></g>
-    <path id="cejaI" d="M140 214 Q162 203 184 211" stroke="${PELO}" stroke-width="9" fill="none" stroke-linecap="round"/>
-    <path id="cejaD" d="M216 211 Q238 203 260 214" stroke="${PELO}" stroke-width="9" fill="none" stroke-linecap="round"/>
-    <path d="M201 258 Q192 278 205 281" stroke="#d99a76" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path class="boca" data-cara="neutral" d="M180 304 Q200 318 220 304" stroke="${BOCA}" stroke-width="7" fill="none" stroke-linecap="round"/>
-    <path class="boca" data-cara="contenta" d="M170 298 Q200 342 230 298 Z" fill="${BOCA}" stroke="${BOCA}" stroke-width="4" stroke-linejoin="round"/>
-    <path class="boca" data-cara="preocupada" d="M178 314 Q189 302 200 309 Q211 316 222 305" stroke="${BOCA}" stroke-width="7" fill="none" stroke-linecap="round"/>
-    <ellipse class="boca" data-cara="sorprendida" cx="200" cy="310" rx="15" ry="19" fill="${BOCA}"/>
-  </g>
-</svg>`;
-
-// ---------- Escenario: peluquería en línea fina sobre el fondo de la marca ----------
-const ESCENARIOS = {
-  peluqueria: `<svg viewBox="0 0 1500 760" width="1500" height="760" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#7dd3fc" stroke-width="4" opacity=".32">
-      <circle cx="750" cy="300" r="250"/><circle cx="750" cy="300" r="222"/>
-      <path d="M750 550 L750 610 M700 610 L800 610"/>
-      <path d="M120 250 L470 250"/>
-      <rect x="150" y="160" width="46" height="90" rx="12"/><rect x="215" y="130" width="40" height="120" rx="10"/><path d="M225 130 L225 110 L245 110 L245 130"/>
-      <rect x="280" y="185" width="60" height="65" rx="14"/><rect x="365" y="150" width="44" height="100" rx="20"/>
-      <path d="M120 400 L470 400"/><rect x="160" y="330" width="120" height="70" rx="8"/><rect x="300" y="345" width="130" height="55" rx="8"/>
-      <path d="M1180 0 L1180 120"/><path d="M1110 190 Q1180 100 1250 190 Z"/>
-      <path d="M0 735 L1500 735"/><path d="M200 735 L120 760 M500 735 L470 760 M1000 735 L1030 760 M1300 735 L1380 760"/>
-      <path d="M1330 735 L1300 640 L1420 640 L1390 735"/>
-      <path d="M1360 640 C1300 560 1290 500 1320 450 M1360 640 C1370 560 1400 520 1440 500 M1360 640 C1340 580 1360 520 1380 470"/>
-    </g>
-    <g stroke="${p.claro}" stroke-width="5" opacity=".55">
-      <circle cx="1120" cy="420" r="26"/><circle cx="1180" cy="420" r="26"/><path d="M1135 400 L1240 300 M1165 400 L1060 300"/>
-      <path d="M1270 300 L1270 470"/><path d="M1270 320 L1300 320 M1270 345 L1300 345 M1270 370 L1300 370 M1270 395 L1300 395 M1270 420 L1300 420 M1270 445 L1300 445"/>
-    </g>
-  </svg>`,
-};
+// ---------- Personajes y escenarios (personajes.mjs) ----------
+// Cada escena puede llevar «quien» (marta, javi, lola, carmen); por defecto, el protagonista de la historia.
+// Cada personaje sale en su propio escenario: al cambiar de personaje hay un corte de escena.
+const prota = h.personaje || 'marta';
+const quienes = [...new Set(h.escenas.map((e) => e.quien || prota))];
+for (const q of quienes) if (!PERSONAJES[q]) { console.error('Personaje desconocido:', q, '· existen:', Object.keys(PERSONAJES).join(', ')); process.exit(1); }
+const actores = quienes.map((q) => `<div class="actor" data-p="${q}"><div class="fondo">${escenario(PERSONAJES[q].escenario, p.claro)}</div><div class="pj">${PERSONAJES[q].svg(p.claro)}</div></div>`).join('');
 
 // ---------- Objetos (tarjetas blancas, como el aviso de Nexa) ----------
 function htmlObjeto(o) {
@@ -181,7 +137,7 @@ const CARAS = {
   neutral: { cy: 0, cr: 0, ojo: 1 }, contenta: { cy: -7, cr: -5, ojo: 0.85 },
   preocupada: { cy: -3, cr: 16, ojo: 1 }, sorprendida: { cy: -20, cr: 0, ojo: 1.18 },
 };
-const ESC = escenas.map((e) => ({ ini: e.ini, fin: e.fin, cara: e.cara || 'neutral', cam: CAMARAS[e.camara || 'lejos'], obj: !!e.objeto, boc: !!e.bocadillo }));
+const ESC = escenas.map((e) => ({ ini: e.ini, fin: e.fin, cara: e.cara || 'neutral', quien: e.quien || prota, cam: CAMARAS[e.camara || 'lejos'], obj: !!e.objeto, boc: !!e.bocadillo }));
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;800&display=swap');
@@ -209,10 +165,11 @@ h2 .w{display:inline-block}
 .palabra b{font-family:'Archivo Black';font-size:96px;letter-spacing:-1px;line-height:1.05}
 .palabra em{flex-basis:100%;font-style:normal;font-weight:700;font-size:38px;opacity:.8;margin-top:6px}
 #escenario{position:absolute;left:0;top:620px;width:1080px;height:760px;overflow:visible}
-#fondo{position:absolute;left:-210px;top:0}
+.actor{position:absolute;inset:0;opacity:0}
+.fondo{position:absolute;left:-210px;top:0}
 #mundo{position:absolute;inset:0;transform-origin:300px 380px}
-#marta{position:absolute;top:200px;left:340px;width:400px;height:560px;transform-origin:200px 560px}
-#marta::after{content:'';position:absolute;left:20px;right:20px;bottom:-14px;height:30px;border-radius:50%;background:#0006;filter:blur(10px);z-index:-1}
+.pj{position:absolute;top:200px;left:340px;width:400px;height:560px;transform-origin:200px 560px}
+.pj::after{content:'';position:absolute;left:20px;right:20px;bottom:-14px;height:30px;border-radius:50%;background:#0006;filter:blur(10px);z-index:-1}
 .boc{position:absolute;top:10px;background:#fff;color:#0b1b2e;font-weight:800;font-size:40px;line-height:1.15;padding:24px 30px;border-radius:30px;max-width:420px;opacity:0;box-shadow:0 30px 60px -20px #000;z-index:3}
 .boc::after{content:'';position:absolute;left:36px;bottom:-26px;border:16px solid transparent;border-top:22px solid #fff;border-left:22px solid #fff}
 #objetos{position:absolute;left:0;top:620px;width:1080px;height:760px;z-index:3}
@@ -252,12 +209,12 @@ h2 .w{display:inline-block}
 #subs span.on{color:${p.claro};text-shadow:0 0 40px ${p.claro}88}
 </style></head><body><div id="lienzo"><div id="camara">
 <div id="brillo"></div><div id="brillo2"></div><div id="rejilla"></div>
-<div id="escenario"><div id="mundo"><div id="fondo">${ESCENARIOS[h.escenario] || ''}</div><div id="marta">${marta}</div></div>
+<div id="escenario"><div id="mundo">${actores}</div>
 ${escenas.filter((e) => e.bocadillo).map((e) => `<div class="boc" data-k="${e.k}">${e.bocadillo}</div>`).join('')}</div>
 <div id="objetos">${escenas.filter((e) => e.objeto).map((e) => `<div class="slot" data-k="${e.k}">${htmlObjeto(e.objeto)}</div>`).join('')}</div>
 <div id="titulos">${escenas.map(htmlTitulo).join('')}</div>
 </div>
-<div class="cab"><div class="marca"><i></i>nexa</div><div class="chip">${h.chip || p.nombre}</div></div>
+<div class="cab"><div class="marca"><i></i>nexa</div><div class="chip">${h.chip || 'El caso de ' + PERSONAJES[prota].nombre}</div></div>
 <div id="subs"></div><div id="destello"></div>
 </div><script>
 const ESC = ${JSON.stringify(ESC)};
@@ -299,26 +256,30 @@ function pintar(t) {
   $('#camara').style.transform = 'scale(' + (1 + entrada + 0.03 * golpe + 0.006 * Math.sin(t * 1.3)) + ')';
   $('#destello').style.opacity = corte >= 0 && corte < 0.18 ? 0.12 * (1 - corte / 0.18) : 0;
   // Cámara del escenario: se desliza de un encuadre al siguiente
-  const kc = k === 0 ? 1 : suave(lim(loc / 0.55));
+  // Cambio de personaje = corte de escena: sin deslizar la cámara ni mezclar caras
+  const cambio = k > 0 && prev.quien !== e.quien;
+  for (const ac of $$('.actor')) ac.style.opacity = ac.dataset.p === e.quien ? 1 : 0;
+  const act = document.querySelector('.actor[data-p="' + e.quien + '"]'), q = (s) => act.querySelector(s);
+  const kc = k === 0 || cambio ? 1 : suave(lim(loc / 0.55));
   const cx = mezcla(prev.cam.x, e.cam.x, kc), cs = mezcla(prev.cam.s, e.cam.s, kc), cy = mezcla(prev.cam.y, e.cam.y, kc);
   $('#mundo').style.transform = 'translateY(' + cy + 'px) scale(' + cs + ')';
-  $('#marta').style.left = (cx - 200) + 'px';
-  $('#fondo').style.transform = 'translateX(' + ((cx - 540) * 0.35 + Math.sin(t * 0.4) * 6) + 'px)';
+  q('.pj').style.left = (cx - 200) + 'px';
+  q('.fondo').style.transform = 'translateX(' + ((cx - 540) * 0.35 + Math.sin(t * 0.4) * 6) + 'px)';
   // Personaje: respira, mueve la cabeza, parpadea y cambia de cara
-  const salto = k > 0 && e.cara !== prev.cara && loc < 0.5 ? Math.sin(lim(loc / 0.35) * Math.PI) * 18 : 0;
-  $('#cuerpo').setAttribute('transform', 'translate(0 ' + (Math.sin(t * 2.2) * 3) + ')');
-  $('#marta').style.transform = 'translateY(' + (-salto) + 'px) scale(' + (1 + Math.sin(t * 2.2) * 0.006) + ')';
-  $('#cabeza').setAttribute('transform', 'rotate(' + (Math.sin(t * 1.1) * 2.5 + (e.cara === 'preocupada' ? -4 : 0) * suave(lim(loc / 0.4))) + ' 200 360)');
-  const kx = k === 0 ? 1 : lim(loc / 0.25);
-  const A = CARAS[prev.cara], B = CARAS[e.cara];
+  const salto = k > 0 && (e.cara !== prev.cara || cambio) && loc < 0.5 ? Math.sin(lim(loc / 0.35) * Math.PI) * 18 : 0;
+  q('.cuerpo').setAttribute('transform', 'translate(0 ' + (Math.sin(t * 2.2) * 3) + ')');
+  q('.pj').style.transform = 'translateY(' + (-salto) + 'px) scale(' + (1 + Math.sin(t * 2.2) * 0.006) + ')';
+  q('.cabeza').setAttribute('transform', 'rotate(' + (Math.sin(t * 1.1) * 2.5 + (e.cara === 'preocupada' ? -4 : 0) * suave(lim(loc / 0.4))) + ' 200 360)');
+  const kx = k === 0 || cambio ? 1 : lim(loc / 0.25);
+  const A = CARAS[cambio ? e.cara : prev.cara], B = CARAS[e.cara];
   const cyv = mezcla(A.cy, B.cy, kx), cr = mezcla(A.cr, B.cr, kx);
-  $('#cejaI').setAttribute('transform', 'translate(0 ' + cyv + ') rotate(' + (-cr) + ' 162 209)');
-  $('#cejaD').setAttribute('transform', 'translate(0 ' + cyv + ') rotate(' + cr + ' 238 209)');
+  q('.cejaI').setAttribute('transform', 'translate(0 ' + cyv + ') rotate(' + (-cr) + ' 162 209)');
+  q('.cejaD').setAttribute('transform', 'translate(0 ' + cyv + ') rotate(' + cr + ' 238 209)');
   const fase = (t + 0.7) % 3.3; const parp = fase < 0.13 ? 0.12 : 1;
   const ojo = mezcla(A.ojo, B.ojo, kx) * parp;
-  $('#ojoI').setAttribute('transform', 'translate(162 248) scale(1 ' + ojo + ') translate(-162 -248)');
-  $('#ojoD').setAttribute('transform', 'translate(238 248) scale(1 ' + ojo + ') translate(-238 -248)');
-  for (const b of $$('.boca')) b.style.opacity = b.dataset.cara === e.cara ? kx : b.dataset.cara === prev.cara && k > 0 ? 1 - kx : 0;
+  q('.ojoI').setAttribute('transform', 'translate(162 248) scale(1 ' + ojo + ') translate(-162 -248)');
+  q('.ojoD').setAttribute('transform', 'translate(238 248) scale(1 ' + ojo + ') translate(-238 -248)');
+  for (const b of act.querySelectorAll('.boca')) b.style.opacity = b.dataset.cara === e.cara ? kx : b.dataset.cara === prev.cara && k > 0 && !cambio ? 1 - kx : 0;
   // Títulos: el del gancho, completo desde el primer fotograma
   for (const tt of $$('.tit')) {
     const i = +tt.dataset.k, en = i === k;
@@ -435,6 +396,8 @@ const captura = async (tt, fichero, format = 'jpeg') => {
   fs.writeFileSync(fichero, Buffer.from(data, 'base64'));
 };
 
+const fallo = await evalua('(() => { try { pintar(1); return ""; } catch (e) { return String(e && e.stack || e); } })()');
+if (fallo) { console.error('Error en la página:', fallo); }
 if (fotos) {
   console.log('Escenas:', escenas.map((e) => `${e.k} ${e.ini.toFixed(2)}-${e.fin.toFixed(2)}`).join(' · '), `· total ${DURACION.toFixed(1)} s`);
   for (const f of fotos) { const out = path.join(SALIDA, `${h.slug}-foto-${f}.png`); await captura(f, out, 'png'); console.log(out); }

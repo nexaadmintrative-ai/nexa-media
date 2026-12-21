@@ -9,6 +9,18 @@
 //   camara: cerca | lejos | objeto (encuadre de la escena)
 //   sonido: efecto al entrar el objeto (pop | ding | tic | papel)
 export const historias = [
+  // Prueba del reparto (no se publica): un personaje por escena
+  {
+    slug: 'h00-reparto', pilar: 'ayudas', personaje: 'marta', chip: 'El reparto',
+    escenas: [
+      { voz: 'Esta es Marta, peluquera.', titulo: 'Marta, <span class="res">peluquera</span>.', cara: 'contenta', camara: 'lejos' },
+      { voz: 'Este es Javi, que tiene un taller.', titulo: 'Javi, <span class="res">mecánico</span>.', quien: 'javi', cara: 'preocupada', bocadillo: '¿Otra multa?', camara: 'cerca' },
+      { voz: 'Ella es Lola, y lleva un bar.', titulo: 'Lola, <span class="res">hostelera</span>.', quien: 'lola', cara: 'sorprendida', objeto: { tipo: 'recibo', etiqueta: 'Factura de la luz', valor: 'Sube en enero', nota: 'Ejemplo' }, camara: 'objeto' },
+      { voz: 'Y Carmen, la gestora, que lo explica todo.', titulo: 'Carmen, la <span class="res">gestora</span>.', quien: 'carmen', cara: 'neutral', objeto: { tipo: 'calendario', mes: 'Enero', dia: '30', nota: 'Ejemplo' }, camara: 'objeto' },
+      { voz: 'Comenta hola.', titulo: 'Te lo envío por mensaje.', quien: 'carmen', cara: 'contenta', camara: 'lejos', cierre: true },
+    ],
+    palabra: 'HOLA', regalo: 'y te envío los pasos', mensaje: '', caption: '',
+  },
   {
     slug: 'h01-marta-cuota-31-12',
     pilar: 'ayudas',
