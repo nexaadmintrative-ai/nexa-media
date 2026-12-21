@@ -154,4 +154,22 @@ export const reels = [
     caption:
       'Han robado datos de clientes de GLS. Lo siguiente son los avisos de entrega falsos.\n\nGLS Spain ha comunicado un acceso no autorizado a su extranet, la plataforma con la que muchas empresas gestionan sus envíos: se copiaron nombres, direcciones, correos y teléfonos de parte de proveedores y destinatarios. Lo ha notificado a la AEPD y advierte de posibles intentos de fraude por mensaje o llamada.\n\nTres cosas que puedes hacer hoy:\n1. Desconfía de cualquier SMS o correo que pida pagar unos euros para entregar un paquete.\n2. Mira el remitente: GLS recuerda que sus correos llegan de gls-spain.es o gls-spain.com.\n3. Avisa a tus clientes de que tú nunca les pedirás pagar por SMS.\n\nFuentes: comunicado de GLS Spain (19-12-2026, recogido por Público, elDiario.es y Mundiario) y consejos de seguridad de GLS Spain.\n\n¿Has recibido ya algún aviso de entrega raro? Comenta SÍ o NO.\n\nNexa te avisa de las brechas y estafas que afectan a negocios como el tuyo. Beta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #ecommerce #tiendaonline',
   },
+  {
+    slug: 'r08-pension-autonomos-31-12',
+    pilar: 'ayudas',
+    etq: 'IRPF 2026 · Hasta el 31-12',
+    gancho: 'Autónomo: hasta 5.750&nbsp;€ <span class="res">que desgravan antes del 31-12.</span>',
+    voz: 'Autónomo: aún puedes bajar tu IRPF antes del treinta y uno.',
+    palabra: 'PLAN',
+    regalo: 'y te envío los pasos antes del 31-12',
+    mensaje: 'Hola, aquí tienes los pasos para aportar antes del 31-12: 1) Plan de pensiones individual: hasta 1.500 € al año. 2) Plan de empleo simplificado para autónomos: hasta 4.250 € más (5.750 € en total). 3) Tope: el 30 % de tus rendimientos netos del trabajo y de la actividad. 4) La aportación tiene que estar hecha antes del 31-12 para reducir la renta de 2026: pregunta a tu entidad su fecha límite, porque algunas cierran antes. Confirma tu caso con tu asesor. Fuente: Ley 12/2022 de planes de pensiones de empleo. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=plan-21-12',
+    puntos: [
+      { cifra: 1500, dec: 0, unidad: '&nbsp;€', titulo: 'en tu plan individual.', fuente: 'Fuente: Ley 12/2022 de planes de pensiones.', voz: 'Mil quinientos euros en un plan individual.' },
+      { cifra: 4250, dec: 0, unidad: '&nbsp;€', titulo: 'más en un plan para autónomos.', voz: 'Y cuatro mil doscientos cincuenta más en un plan para autónomos.' },
+      { cifra: 2000, dec: 0, unidad: '&nbsp;€', titulo: 'menos de IRPF si ganas 40.000&nbsp;€.', fuente: 'Fuente: Finect, ejemplo con la escala general.', voz: 'Si ganas cuarenta mil, unos dos mil euros menos.' },
+    ],
+    cierre: { titulo: 'Te lo envío por mensaje.', voz: 'Comenta plan y te envío los pasos.', aviso: { seccion: 'Ayudas · Hacienda', nota: 'Vence el 31-12', titulo: 'Aportaciones que reducen tu IRPF de 2026', boton: 'Ver los pasos' } },
+    caption:
+      'Autónomo: hasta 5.750 € que reducen tu IRPF si los aportas antes del 31-12.\n\nComenta PLAN y te envío los pasos antes del 31-12 por mensaje.\n\nDesde la Ley 12/2022, el autónomo puede aportar 1.500 € a un plan individual y 4.250 € más a un plan de empleo simplificado, con el tope del 30 % de sus rendimientos netos. Con 40.000 € de rendimiento, el ahorro ronda los 2.000 € (ejemplo de Finect con la escala general). Confirma tu caso con tu asesor.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #planesdepensiones #renta2026',
+  },
 ];
