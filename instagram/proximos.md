@@ -6,15 +6,6 @@ La misma lista se ve en la página del análisis, en «Próximos Reels». Las id
 
 ---
 
-## 22-12 · 13:30 · ayudas (dinero) · Lola + Carmen · palabra IVA
-
-- **Gancho:** «Lola puede dejar de hacer el IVA cada trimestre.» (si se aprueba) · «A Lola le quitan el IVA anual.» (si no se aprueba) · «Hoy se vota el IVA de Lola.» (si aún no se sabe a las 13:00).
-- **Historia:** Lola, en su bar, hace el IVA cada tres meses y le quita horas (planteamiento). Ese martes el Congreso vota el Real Decreto-ley 43/2026 (problema: si no se convalida, pierde su vigencia). Carmen, la gestora, explica la clave: declaración de IVA anual voluntaria si facturas hasta 85.000 €; gastos de difícil justificación del 5 % al 10 % (máximo 3.000 €); pago fraccionado del IRPF del 20 % al 19 % si facturas menos de 250.000 €. Desenlace: Lola sabe qué tiene que pedir y cuándo.
-- **Objetos:** `calendario` (22 de diciembre, «Se vota hoy»), `grafica` o `recibo` para el IVA trimestral → anual.
-- **Antes de grabarlo:** mirar el resultado de la votación (sesión a partir de las 10:00). Contar solo lo que se haya aprobado.
-- **Regalo:** «y te envío lo que cambia y cuándo se pide».
-- **Fuentes que hay que volver a comprobar:** orden del día del Congreso (https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf); Rankia y Afiris sobre el Real Decreto-ley 43/2026.
-
 ## Sin fecha · seguridad · Javi · palabra IBAN
 
 - **Gancho:** «La factura es real. El IBAN, no.»

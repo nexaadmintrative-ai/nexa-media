@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 22-12-2026 · h02-lola-iva-anual · IVA
+
+```
+Hola, aquí tienes lo que cambia y cuándo se pide: 1) IVA anual voluntario si tu volumen de operaciones del año anterior no pasó de 85.000 €. 2) Hacienda calcula tres pagos a cuenta (abril, julio y octubre), cada uno de una cuarta parte de la cuota del año anterior; la declaración de 2027 se presenta en enero de 2028. 3) Para 2027 se pide en marzo con el modelo 036. 4) Depende de que se convalidara el Real Decreto-ley 43/2026 el 22-12: confírmalo con tu asesor. Fuente: Real Decreto-ley 43/2026. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=iva-22-12
+```
+
 ## 21-12-2026 · r08-pension-autonomos-31-12 · PLAN
 
 ```
