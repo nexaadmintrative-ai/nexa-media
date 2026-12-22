@@ -6,14 +6,6 @@ La misma lista se ve en la página del análisis, en «Próximos Reels». Las id
 
 ---
 
-## Sin fecha · seguridad · Javi · palabra IBAN
-
-- **Gancho:** «La factura es real. El IBAN, no.»
-- **Historia:** a Javi le llega un correo de su proveedor de recambios con una «nueva cuenta bancaria» (planteamiento). La factura es buena, pero el IBAN es del estafador (problema, cara preocupada, bocadillo «¿Han cambiado de banco?»). La clave: llamar al número que ya tenía, nunca al del correo; si no lo confirman por teléfono, no se paga. Desenlace: Javi llama, era falso, no pierde el dinero.
-- **Objetos:** `recibo` (factura con el sello «IBAN cambiado»), `movil` (llamada al proveedor, «Confirmado: es falso»).
-- **Regalo:** «y te envío los pasos para comprobar una factura».
-- **Fuentes que hay que volver a comprobar:** aviso de INCIBE recogido por Asturias Mundial (https://www.asturiasmundial.com/noticia/144075/una-factura-real-iban-falso-dinero-desaparece-alerta-asturias-por-correo-puede-vaciar-empresa) y El Diario Cantabria (aviso a comercios en Navidad).
-
 ## Sin fecha · ayudas (dinero) · Marta o Lola · palabra MÓDULOS · solo hasta el 31-12
 
 - **Gancho:** «Tienes hasta el 31 de diciembre para salir de módulos.»

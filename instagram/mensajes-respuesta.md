@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 22-12-2026 · h03-javi-iban-falso · IBAN
+
+```
+Hola, aquí tienes los pasos para comprobar una factura: 1) Si un proveedor te pide pagar en una cuenta nueva, para el pago. 2) Llámale al número que ya tenías en tu agenda o en una factura anterior, nunca al del correo. 3) Desconfía de las prisas y de los IBAN de otro país. 4) Usa la verificación del beneficiario de tu banco, gratuita en transferencias en euros. 5) Si ya has pagado, llama a tu banco al momento, denuncia y llama al 017 de INCIBE. Fuente: Guardia Civil e INCIBE. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=iban-22-12
+```
+
 ## 22-12-2026 · h02-lola-iva-anual · IVA
 
 ```
