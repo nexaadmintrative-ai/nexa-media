@@ -127,4 +127,57 @@ export const historias = [
     caption:
       'Lola podría hacer el IVA una vez al año en lugar de cuatro.\n\nComenta IVA y te envío lo que cambia y cuándo se pide por mensaje.\n\nEl Real Decreto-ley 43/2026 crea una declaración anual de IVA voluntaria para quien no supere 85.000 € de volumen de operaciones, desde el 1 de enero de 2027. Hoy, 22 de diciembre, la Diputación Permanente del Congreso vota si lo convalida: si no, decae. Lola es un personaje; el decreto es real (fuente: Real Decreto-ley 43/2026, BOE).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #iva #hosteleria #hacienda',
   },
+  {
+    slug: 'h03-javi-iban-falso',
+    pilar: 'seguridad',
+    chip: 'El caso de Javi',
+    personaje: 'javi',
+    escenario: 'taller',
+    escenas: [
+      {
+        voz: 'La factura que recibe Javi es real. El IBAN, no.',
+        titulo: 'La factura es real. <span class="res">El IBAN, no</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Javi tiene un taller, y le llega un correo de su proveedor de recambios.',
+        titulo: 'Un correo de su <span class="res">proveedor</span>.',
+        cara: 'neutral', objeto: { tipo: 'movil', app: 'Correo', accion: 'Factura de recambios', ok: 'Recibida' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'La factura cuadra, pero le pide que pague en una cuenta nueva.',
+        titulo: 'Pague en <span class="res">otra cuenta</span>.',
+        cara: 'preocupada', bocadillo: '¿Han cambiado de banco?',
+        objeto: { tipo: 'recibo', etiqueta: 'Factura de recambios', valor: 'IBAN nuevo', nota: 'Pague aquí desde ahora' }, camara: 'cerca', sonido: 'papel',
+      },
+      {
+        voz: 'Con un correo así, una empresa de Palma pagó doce mil euros a estafadores.',
+        titulo: '<span class="res">12.000&nbsp;€</span> a una cuenta falsa.',
+        cara: 'sorprendida', objeto: { tipo: 'recibo', etiqueta: 'Empresa de Palma', valor: '12.000 € perdidos', nota: 'Caso real' }, camara: 'objeto', sonido: 'pop',
+        fuente: 'Fuente: Guardia Civil, 14-12-2026.',
+      },
+      {
+        voz: 'La clave: llama al número que ya tenías, nunca al del correo. Si no lo confirman, no pagas.',
+        titulo: 'Llama al número <span class="res">de siempre</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'movil', app: 'Teléfono', accion: 'Llamar al proveedor', ok: 'Número de tu agenda' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Guardia Civil e INCIBE.',
+      },
+      {
+        voz: 'Javi llamó. Su proveedor no había cambiado de banco: el correo era falso.',
+        titulo: 'Era <span class="res">falso</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Transferencia', valor: 'Pago parado', nota: 'Correo falso' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta IBAN y te envío los pasos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'IBAN',
+    regalo: 'y te envío los pasos para comprobar una factura',
+    mensaje:
+      'Hola, aquí tienes los pasos para comprobar una factura: 1) Si un proveedor te pide pagar en una cuenta nueva, para el pago. 2) Llámale al número que ya tenías en tu agenda o en una factura anterior, nunca al del correo. 3) Desconfía de las prisas y de los IBAN de otro país. 4) Usa la verificación del beneficiario de tu banco, gratuita en transferencias en euros. 5) Si ya has pagado, llama a tu banco al momento, denuncia y llama al 017 de INCIBE. Fuente: Guardia Civil e INCIBE. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=iban-22-12',
+    caption:
+      'La factura es real. El IBAN, no.\n\nComenta IBAN y te envío los pasos para comprobar una factura por mensaje.\n\nLa Guardia Civil investiga dos estafas de 17.000 € en total con facturas de proveedores alteradas: una empresa de Palma pagó 12.000 € a una cuenta falsa. Antes de pagar en un IBAN nuevo, llama al número que ya tenías. Javi es un personaje; el caso es real (fuente: Guardia Civil, 14-12-2026, e INCIBE).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #talleres',
+  },
 ];
