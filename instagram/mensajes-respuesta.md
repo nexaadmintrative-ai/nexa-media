@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 23-12-2026 · h04-marta-modulos-31-12 · MÓDULOS
+
+```
+Hola, aquí tienes los límites y los pasos: 1) Para seguir en módulos en 2027: hasta 250.000 € de ingresos, 125.000 € facturados a empresas y profesionales y 250.000 € de compras (Real Decreto-ley 43/2026, convalidado el 22-12). 2) Para salir, presenta el modelo 036 antes del 31-12-2026 en la sede de la Agencia Tributaria. 3) Haz cuentas antes con tus gastos reales: por regla general, la renuncia obliga varios años. Confírmalo con tu asesor. Fuente: Agencia Tributaria y Real Decreto-ley 43/2026. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=modulos-23-12
+```
+
 ## 22-12-2026 · h03-javi-iban-falso · IBAN
 
 ```

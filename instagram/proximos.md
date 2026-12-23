@@ -6,8 +6,4 @@ La misma lista se ve en la página del análisis, en «Próximos Reels». Las id
 
 ---
 
-## Sin fecha · ayudas (dinero) · Marta o Lola · palabra MÓDULOS · solo hasta el 31-12
-
-- **Gancho:** «Tienes hasta el 31 de diciembre para salir de módulos.»
-- **Idea:** quien tributa en módulos decide antes del 31-12 si sigue en 2027 (límites del BOE). Carmen explica los límites; el desenlace es decidirlo a tiempo.
-- **Fuente que hay que volver a comprobar:** Autónomos y Emprendedor, 1-12-2026 (https://www.autonomosyemprendedor.es/autonomos/hacienda/boe-fija-plazo-que-autonomos-modulos-decidan-cumplen-limites-continuar-2027/20261201155843057141.html).
+(Sin ideas pendientes: la de MÓDULOS se publicó el 23-12 como h04-marta-modulos-31-12.)
