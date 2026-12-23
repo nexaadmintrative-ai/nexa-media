@@ -233,4 +233,61 @@ export const historias = [
     caption:
       'Si tributas por módulos, tienes hasta el 31 de diciembre para decidir si sigues en 2027.\n\nComenta MÓDULOS y te envío los límites y los pasos por mensaje.\n\nEl Real Decreto-ley 43/2026, convalidado el 22 de diciembre, mantiene para 2027 los límites de 250.000 € de ingresos y 125.000 € facturados a empresas. La renuncia se presenta con el modelo 036 hasta el 31-12. Marta es un personaje; el plazo es real (fuente: Real Decreto-ley 43/2026 y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #modulos #hacienda #peluqueria',
   },
+  {
+    slug: 'h05-lola-decreto-aprobado',
+    pilar: 'ayudas',
+    chip: 'El caso de Lola',
+    personaje: 'lola',
+    escenario: 'bar',
+    escenas: [
+      {
+        voz: '¡Aprobado! El Congreso ha dicho que sí al decreto de autónomos y trae cuatro cambios que notarás en el bolsillo.',
+        titulo: 'Decreto de autónomos: <span class="res">¡aprobado!</span>',
+        cara: 'sorprendida', camara: 'lejos',
+      },
+      {
+        voz: 'Uno: el IVA, una vez al año si facturas hasta ochenta y cinco mil euros.',
+        titulo: '1. IVA <span class="res">una vez al año</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'IVA anual', valor: 'Hasta 85.000 €', nota: 'Voluntario' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Pero ojo, sigues pagando en abril, en julio y en octubre. Es voluntario y se pide en marzo.',
+        titulo: 'Ojo: pagas en <span class="res">abril, julio y octubre</span>.',
+        cara: 'preocupada', bocadillo: '¿Y sigo pagando?',
+        objeto: { tipo: 'recibo', etiqueta: 'Pagos a cuenta', valor: 'Abril, julio, octubre', nota: 'Se pide en marzo' }, camara: 'cerca', sonido: 'pop',
+      },
+      {
+        voz: 'Dos: los gastos difíciles de justificar. En la renta de este año restas el diez por ciento, en vez del cinco, con un tope de tres mil euros.',
+        titulo: '2. Gastos: <span class="res">10&nbsp;%</span>, no 5&nbsp;%.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Difícil justificación', valor: '10 % (antes 5 %)', nota: 'Tope 3.000 €' }, camara: 'objeto', sonido: 'ding',
+      },
+      {
+        voz: 'Tres: el pago trimestral del IRPF baja del veinte al diecinueve por ciento.',
+        titulo: '3. IRPF: <span class="res">19&nbsp;%</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'grafica', etiqueta: 'Pago trimestral del IRPF', antes: '20 %', ahora: '19 %' }, camara: 'objeto', sonido: 'tic',
+      },
+      {
+        voz: 'Si ganas seis mil euros en un trimestre, pagas sesenta menos.',
+        titulo: '<span class="res">60&nbsp;€ menos</span> al trimestre.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Trimestre de 6.000 €', valor: '60 € menos', nota: 'Desde 2027' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Y cuatro: Verifactu se retrasa hasta octubre de dos mil veintiocho.',
+        titulo: '4. Verifactu, a <span class="res">octubre de 2028</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'calendario', mes: 'Octubre de 2028', dia: '6', nota: 'Verifactu' }, camara: 'objeto', sonido: 'tic',
+        fuente: 'Fuente: Real Decreto-ley 43/2026, convalidado el 22-12.',
+      },
+      {
+        voz: 'Comenta decreto y te envío los cuatro cambios.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'DECRETO',
+    regalo: 'y te envío los cuatro cambios con sus fechas',
+    mensaje:
+      'Hola, aquí tienes los cuatro cambios: 1) IVA anual voluntario hasta 85.000 €: pagos a cuenta en abril, julio y octubre; se pide en marzo de 2027 (modelo 036). 2) Gastos de difícil justificación: 10 % en vez de 5 %, tope de 3.000 €, en la renta de 2026. 3) Pago fraccionado del IRPF: del 20 al 19 % desde 2027. 4) Verifactu, aplazado al 6-10-2028. Fuente: Real Decreto-ley 43/2026, convalidado el 22-12. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=decreto-23-12',
+    caption:
+      'Aprobado el decreto de autónomos: cuatro cambios que notarás en el bolsillo.\n\nComenta DECRETO y te envío los cuatro cambios con sus fechas por mensaje.\n\nIVA anual voluntario hasta 85.000 €, gastos de difícil justificación al 10 % (tope de 3.000 €), pago fraccionado del IRPF al 19 % y Verifactu aplazado a octubre de 2028. Lola es un personaje; los cambios son reales (fuente: Real Decreto-ley 43/2026, convalidado por la Diputación Permanente del Congreso el 22-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #iva #irpf #verifactu',
+  },
 ];
