@@ -180,4 +180,57 @@ export const historias = [
     caption:
       'La factura es real. El IBAN, no.\n\nComenta IBAN y te envío los pasos para comprobar una factura por mensaje.\n\nLa Guardia Civil investiga dos estafas de 17.000 € en total con facturas de proveedores alteradas: una empresa de Palma pagó 12.000 € a una cuenta falsa. Antes de pagar en un IBAN nuevo, llama al número que ya tenías. Javi es un personaje; el caso es real (fuente: Guardia Civil, 14-12-2026, e INCIBE).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #talleres',
   },
+  {
+    slug: 'h04-marta-modulos-31-12',
+    pilar: 'ayudas',
+    chip: 'El caso de Marta',
+    personaje: 'marta',
+    escenario: 'peluqueria',
+    escenas: [
+      {
+        voz: 'Marta tiene hasta el treinta y uno para salir de módulos.',
+        titulo: 'Marta decide <span class="res">antes del 31</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Es peluquera, y paga su IRPF por módulos, según su local y su personal.',
+        titulo: 'Paga por <span class="res">módulos</span>.',
+        cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'IRPF por módulos', valor: 'Según su local', nota: 'Estimación objetiva' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Este año ha tenido muchos gastos, y duda si le compensa seguir así.',
+        titulo: '¿Le <span class="res">compensa</span> seguir?',
+        cara: 'preocupada', bocadillo: '¿Y si pago de más?',
+        objeto: { tipo: 'recibo', etiqueta: 'Gastos de 2026', valor: 'Más altos', nota: 'Obras en el local' }, camara: 'cerca', sonido: 'pop',
+      },
+      {
+        voz: 'Y el plazo para salir de módulos en dos mil veintisiete acaba el treinta y uno.',
+        titulo: 'Se acaba el <span class="res">31 de diciembre</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '31', nota: 'Renuncia para 2027' }, camara: 'objeto', sonido: 'tic',
+      },
+      {
+        voz: 'La clave: puede seguir hasta doscientos cincuenta mil euros de ingresos. Para salir, modelo cero treinta y seis.',
+        titulo: 'Límite: <span class="res">250.000&nbsp;€</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Límites para 2027', valor: '250.000 € de ingresos', nota: '125.000 € a empresas' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Real Decreto-ley 43/2026, convalidado el 22-12.',
+      },
+      {
+        voz: 'Marta hizo cuentas con su gestora y presentó el cero treinta y seis a tiempo.',
+        titulo: 'Decidido <span class="res">a tiempo</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Agencia Tributaria', accion: 'Modelo 036: renuncia a módulos', ok: 'Presentado' }, camara: 'cerca', sonido: 'ding',
+        fuente: 'Plazo: hasta el 31-12-2026, con efectos en 2027.',
+      },
+      {
+        voz: 'Comenta módulos y te envío los límites y los pasos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'MÓDULOS',
+    regalo: 'y te envío los límites y los pasos',
+    mensaje:
+      'Hola, aquí tienes los límites y los pasos: 1) Para seguir en módulos en 2027: hasta 250.000 € de ingresos, 125.000 € facturados a empresas y profesionales y 250.000 € de compras (Real Decreto-ley 43/2026, convalidado el 22-12). 2) Para salir, presenta el modelo 036 antes del 31-12-2026 en la sede de la Agencia Tributaria. 3) Haz cuentas antes con tus gastos reales: por regla general, la renuncia obliga varios años. Confírmalo con tu asesor. Fuente: Agencia Tributaria y Real Decreto-ley 43/2026. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=modulos-23-12',
+    caption:
+      'Si tributas por módulos, tienes hasta el 31 de diciembre para decidir si sigues en 2027.\n\nComenta MÓDULOS y te envío los límites y los pasos por mensaje.\n\nEl Real Decreto-ley 43/2026, convalidado el 22 de diciembre, mantiene para 2027 los límites de 250.000 € de ingresos y 125.000 € facturados a empresas. La renuncia se presenta con el modelo 036 hasta el 31-12. Marta es un personaje; el plazo es real (fuente: Real Decreto-ley 43/2026 y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #modulos #hacienda #peluqueria',
+  },
 ];
