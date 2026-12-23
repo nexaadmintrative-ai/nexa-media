@@ -10,6 +10,11 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 23-12-2026 · h05-lola-decreto-aprobado · DECRETO
+```
+Hola, aquí tienes los cuatro cambios: 1) IVA anual voluntario hasta 85.000 €: pagos a cuenta en abril, julio y octubre; se pide en marzo de 2027 (modelo 036). 2) Gastos de difícil justificación: 10 % en vez de 5 %, tope de 3.000 €, en la renta de 2026. 3) Pago fraccionado del IRPF: del 20 al 19 % desde 2027. 4) Verifactu, aplazado al 6-10-2028. Fuente: Real Decreto-ley 43/2026, convalidado el 22-12. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=decreto-23-12
+```
+
 ## 23-12-2026 · h04-marta-modulos-31-12 · MÓDULOS
 
 ```
