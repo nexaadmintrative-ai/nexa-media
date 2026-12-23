@@ -34,6 +34,8 @@ Nota (18-12): Instagram no deja crear Reels de prueba (trial_params) a cuentas c
 
 Nota (21-12, 10:30): 14 historias publicadas con Windsor.ai (no gastan cupo de Metricool), a petición del usuario, para crear las 4 destacadas. Orden: Ayudas (portada, r04, societarios), Seguridad (portada, r01, r06, r07), IA (portada, r02, r05), Cómo funciona (portada, fijada-1, 2, 3). En instagram.com el archivo de historias sale vacío y la web no deja elegirlas: las destacadas se crean desde la app del móvil (historia → Destacar) antes del 22-12 a las 10:30, cuando caducan. El nombre del perfil lo cambió el usuario: «Nexa · IA · Seguridad · Ayudas · Autónomos y Pymes al momento».
 
+Nota (23-12, decisión del usuario): los vídeos ya publicados se han quitado de la carpeta `reels/` de la rama, porque el repositorio pasaba de 50 MB (85 MB) y jsDelivr empezaba a negarse a servirlos. Siguen en el historial de git: el último commit que los tiene todos es `39d8554` (`git show 39d8554:reels/<slug>.mp4 > <slug>.mp4`). Desde ahora, cada vídeo se borra de la rama en cuanto Metricool lo programa.
+
 ## Metricool
 Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Facebook no lo publican las tareas). Cupo de diciembre: 19 publicaciones (plan gratuito de 20 al mes; el usuario ya había usado 1). Desde el 1-01-2027, no publicar hasta que decida el usuario.
 

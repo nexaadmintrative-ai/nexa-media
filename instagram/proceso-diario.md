@@ -4,7 +4,7 @@ Objetivo hasta el 31-12-2026: el máximo de seguidores y de registros en la web 
 Si un formato funciona, el usuario podrá invertir más adelante. Este documento lo siguen las tareas programadas.
 
 ## Dónde se ejecuta (desde el 18-12-2026)
-Las tareas se ejecutan en la nube (tareas programadas de Claude Code), no en el ordenador del usuario. Todo vive en el repositorio público `nexaadmintrative-ai/nexa-media`, rama `claude/instagram`: este manual, el registro, los generadores (carpeta `instagram/`) y los vídeos (carpeta `reels/` de la raíz).
+Las tareas se ejecutan en la nube (tareas programadas de Claude Code), no en el ordenador del usuario. Todo vive en el repositorio público `nexaadmintrative-ai/nexa-media`, rama `claude/instagram`: este manual, el registro, los generadores (carpeta `instagram/`) y, solo mientras se publica cada uno, el vídeo del Reel (carpeta `reels/` de la raíz; ver «Vídeos fuera de la rama»).
 - Al empezar: `git fetch origin claude/instagram && git checkout claude/instagram && git pull --ff-only`, y después `bash instagram/nube/preparar.sh` (instala Chrome y FFmpeg si faltan; dice si está la clave de ElevenLabs).
 - Al terminar (también si algo ha fallado, para que quede apuntado): `git add -A && git commit -m "Instagram: <qué>"` y `git pull --rebase origin claude/instagram && git push origin claude/instagram`. Si el push falla, reintentar tras el pull. Nunca subir nada a `main` ni a otras ramas.
 - Las rutas de este manual son relativas a la raíz del repositorio.
@@ -32,6 +32,7 @@ Metricool descarga los archivos desde una URL pública, así que primero se sube
    - Reel: `media` = [URL del vídeo]; `videoThumbnailUrl` = URL de la portada `.jpg`; `instagramData` `{"type":"REEL","showReelOnFeed":true}`.
 4. La respuesta trae un `plannerUrl`: apuntarlo en el registro (en lugar del media_id).
 5. Si falla, reintentar una vez. Antes de reintentar, mirar con `getScheduledPosts` (de hoy a mañana) que no se haya programado ya, para no publicar dos veces.
+6. **Vídeos fuera de la rama (desde el 23-12-2026, decisión del usuario).** jsDelivr no sirve archivos de un repositorio que pese más de 50 MB, y cada Reel suma unos 6-7 MB. Por eso, en cuanto `createScheduledPost` responde bien (Metricool ya ha copiado el vídeo a sus servidores), borrar el vídeo de la rama con `git rm reels/<slug>.mp4` en el commit final. No se pierde: queda en el historial de git, en el commit con el que se publicó (el hash de la URL de jsDelivr, apuntado en el registro), y se recupera con `git show <hash>:reels/<slug>.mp4 > <slug>.mp4`. Si la publicación falla, el vídeo se deja en `reels/` hasta que se publique. La portada `.jpg` y el audio sí se quedan. Si jsDelivr da 403 «Package size exceeded», mirar qué pesa más con `git ls-files | xargs du -ch | sort -h | tail` y quitar vídeos ya publicados que hayan quedado en la rama.
 
 ## Cupo de Metricool
 El plan gratuito de Metricool permite **20 publicaciones al mes** en total. En diciembre el usuario ya había usado 1: quedan **19 hasta el 31-12** (unos 6 días a 3 publicaciones al día, hasta el ~25-12).
@@ -39,7 +40,7 @@ El plan gratuito de Metricool permite **20 publicaciones al mes** en total. En d
 - **Reparto del cupo (desde el 20-12-2026): solo Reels**, en dos franjas fijas. **13:30**: cada día mientras quede cupo. **19:00**: solo si sobra. Antes de la franja de las 19:00, calcular `quedan` = 19 − filas de diciembre en la tabla «Metricool» y `dias_despues` = 31 − día del mes de hoy; publicar a las 19:00 solo si `quedan > dias_despues`. Si no, apuntar «19:00 sin cupo (reservado para los días que quedan)» y terminar. Así el cupo llega justo hasta el 31-12.
 - **Desde el 1-01-2027 no se publica** hasta que el usuario decida cómo seguir. Apuntarlo en el registro.
 - Cada publicación se apunta en la tabla «Metricool»: fecha, franja, slug, tipo y número del mes (n/19).
-- Las imágenes y los vídeos quedan guardados en la rama `claude/instagram`.
+- Las imágenes quedan guardadas en la rama `claude/instagram`. Los vídeos no: se borran de la rama al publicarlos y quedan en el historial de git (ver «Vídeos fuera de la rama»).
 
 ## Línea de contenido
 Público: autónomos y pequeñas empresas de España. Registro profesional y cercano, sin coloquialismos, en español.
@@ -98,7 +99,7 @@ Con la analítica de Metricool (`getAnalyticsDataByMetrics`), apuntar en «Métr
 - Poco texto en pantalla: el `titulo` de cada escena, 3-7 palabras; la `fuente`, una línea. Los subtítulos ya cuentan el resto. Usar `&nbsp;` entre cifra y símbolo dentro de un título (`0,9&nbsp;%`).
 - El generador hace solo: personaje que respira, parpadea y cambia de cara (con un saltito al cambiar), cámara que se desliza entre encuadres, objetos que entran con rebote y se animan, subtítulos palabra a palabra, música suave que baja cuando habla Lydia y efectos (`sonidos/`). No hace falta tocarlo.
 - **Texto del post de una historia:** además de lo de arriba, una frase que diga que el personaje es ficticio y el dato real («Marta es un personaje; el plazo es real (fuente: …).»). Hashtags: #autonomos #pymes + los del tema (+ #peluqueria si encaja).
-- Publicación: mirar el cupo y publicar con Metricool como dice «Publicar con Metricool» (vídeo copiado a `reels/<slug>.mp4` en la raíz y portada `instagram/reels/<slug>.jpg`, los dos subidos al repositorio para tener URL de jsDelivr).
+- Publicación: mirar el cupo y publicar con Metricool como dice «Publicar con Metricool» (vídeo copiado a `reels/<slug>.mp4` en la raíz y portada `instagram/reels/<slug>.jpg`, los dos subidos al repositorio para tener URL de jsDelivr; después de programarlo, el vídeo se borra de la rama: ver el punto 6 de «Publicar con Metricool»).
 - Voz (obligatoria): cada Reel lleva locución con ElevenLabs (en la nube, la clave está en la variable `ELEVENLABS_API_KEY`), voz «Lydia» (mujer, español de España, cálida y con energía; id SDVJaMLoJa7wc3s2sn7d, modelo eleven_multilingual_v2), como narradora en off. Todas las frases `voz` se locutan de una vez, seguidas; cada escena dura lo que su frase. Las cifras y fechas se escriben en la voz con letras cuando se puedan leer mal («treinta y uno de diciembre»). El audio se guarda en `instagram/reels/audio/<slug>/` (si no cambia el texto, no vuelve a gastar caracteres). Ninguna escena sin `voz`.
 - **Música suave (desde el 21-12-2026; sustituye al «sin música» del 18-12):** `instagram/sonidos/musica-historia.mp3` (piano y cuerdas, sin voces), baja y apartándose cuando habla Lydia. La pone el generador; no buscar ni crear otra.
 
