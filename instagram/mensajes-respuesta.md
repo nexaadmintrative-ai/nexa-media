@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 24-12-2026 · h06-javi-paquete-retenido · PAQUETE
+
+```
+Hola, aquí tienes las señales y qué hacer: 1) Señales: un SMS o correo que pide pagar unos euros para entregar un paquete, con prisa («hoy») y un enlace raro. 2) No pulses el enlace: busca el envío en la web o la app oficial de la empresa, escribiendo tú la dirección. 3) Si ya has metido la tarjeta, llama a tu banco para bloquearla y denuncia. 4) Dudas: 017 de INCIBE, gratuito. Fuente: FACUA (21-12-2026) e INCIBE. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=paquete-24-12
+```
+
 ## 23-12-2026 · h05-lola-decreto-aprobado · DECRETO
 ```
 Hola, aquí tienes los cuatro cambios: 1) IVA anual voluntario hasta 85.000 €: pagos a cuenta en abril, julio y octubre; se pide en marzo de 2027 (modelo 036). 2) Gastos de difícil justificación: 10 % en vez de 5 %, tope de 3.000 €, en la renta de 2026. 3) Pago fraccionado del IRPF: del 20 al 19 % desde 2027. 4) Verifactu, aplazado al 6-10-2028. Fuente: Real Decreto-ley 43/2026, convalidado el 22-12. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=decreto-23-12
