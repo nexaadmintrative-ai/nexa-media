@@ -290,4 +290,57 @@ export const historias = [
     caption:
       'Aprobado el decreto de autónomos: cuatro cambios que notarás en el bolsillo.\n\nComenta DECRETO y te envío los cuatro cambios con sus fechas por mensaje.\n\nIVA anual voluntario hasta 85.000 €, gastos de difícil justificación al 10 % (tope de 3.000 €), pago fraccionado del IRPF al 19 % y Verifactu aplazado a octubre de 2028. Lola es un personaje; los cambios son reales (fuente: Real Decreto-ley 43/2026, convalidado por la Diputación Permanente del Congreso el 22-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #iva #irpf #verifactu',
   },
+  {
+    slug: 'h06-javi-paquete-retenido',
+    pilar: 'seguridad',
+    chip: 'El caso de Javi',
+    personaje: 'javi',
+    escenario: 'taller',
+    escenas: [
+      {
+        voz: 'A Javi le llega un SMS: su paquete está retenido.',
+        titulo: 'Su paquete, <span class="res">retenido</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Tiene un taller, y en Navidad le llegan recambios por mensajería casi cada día.',
+        titulo: 'Recambios <span class="res">en camino</span>.',
+        cara: 'neutral', objeto: { tipo: 'movil', app: 'Mensajería', accion: 'Recambios de freno', ok: 'En reparto' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'El mensaje le pide pagar un euro con noventa y nueve para entregarlo hoy.',
+        titulo: 'Pague <span class="res">1,99&nbsp;€</span> y llega hoy.',
+        cara: 'preocupada', bocadillo: '¿Por 1,99 €?',
+        objeto: { tipo: 'recibo', etiqueta: 'SMS de entrega', valor: 'Pague 1,99 €', nota: 'Enlace en el mensaje' }, camara: 'cerca', sonido: 'papel',
+      },
+      {
+        voz: 'FACUA avisa esta Navidad: se multiplican los SMS que suplantan a empresas de paquetería.',
+        titulo: 'SMS falsos de <span class="res">paquetería</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '21', nota: 'Aviso de FACUA' }, camara: 'objeto', sonido: 'tic',
+        fuente: 'Fuente: FACUA, 21-12-2026.',
+      },
+      {
+        voz: 'La clave: no pulses el enlace. Mira el envío en la web o la app oficial.',
+        titulo: 'Solo en la <span class="res">app oficial</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'movil', app: 'App oficial', accion: 'Buscar el n.º de envío', ok: 'Nada que pagar' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: FACUA. Dudas: 017 de INCIBE, gratuito.',
+      },
+      {
+        voz: 'Javi lo miró en la app: el recambio llegaba mañana, y sin pagar nada.',
+        titulo: 'Sin <span class="res">nada que pagar</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Recambios de freno', valor: 'Llega mañana', nota: 'Sin pagos pendientes' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta paquete y te envío las señales.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'PAQUETE',
+    regalo: 'y te envío las señales y qué hacer',
+    mensaje:
+      'Hola, aquí tienes las señales y qué hacer: 1) Señales: un SMS o correo que pide pagar unos euros para entregar un paquete, con prisa («hoy») y un enlace raro. 2) No pulses el enlace: busca el envío en la web o la app oficial de la empresa, escribiendo tú la dirección. 3) Si ya has metido la tarjeta, llama a tu banco para bloquearla y denuncia. 4) Dudas: 017 de INCIBE, gratuito. Fuente: FACUA (21-12-2026) e INCIBE. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=paquete-24-12',
+    caption:
+      '¿Te ha llegado un SMS de «paquete retenido» que pide pagar 1,99 €? No pulses el enlace.\n\nComenta PAQUETE y te envío las señales y qué hacer por mensaje.\n\nFACUA alerta de que esta Navidad se multiplican los SMS que suplantan a empresas de mensajería y paquetería. Consulta siempre el envío en la web o la app oficial. Javi es un personaje; el aviso es real (fuente: FACUA, 21-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #talleres',
+  },
 ];
