@@ -56,6 +56,8 @@ Desde el 19-12-2026 Instagram se publica con Metricool (Windsor ya no se usa; Fa
 | 23-12 | 19:00 | h05-lola-decreto-aprobado | Reel (formato historia, guion del usuario) | 11/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=1154913215148934532 |
 | 24-12 | 13:30 | h06-javi-paquete-retenido | Reel (formato historia) | 12/19 | https://app.metricool.com/planner/calendar?blogId=8256905&openWithPostUuid=-6627176803155488961 |
 
+- 24-12, 19:00 sin cupo (reservado para los días que quedan): quedan 19 − 12 = 7, que no es más que 31 − 24 = 7. No se hace Reel; quedan 7 publicaciones para las 13:30 del 25 al 31-12.
+
 Cambio del 20-12-2026 (opciones 1, 3, 4, 5 y 6 del análisis del sector): desde el 21-12 solo Reels, programados a las 13:30 (cada día) y a las 19:00 (solo los días que sobra cupo; ver «Reparto del cupo» del manual). Cada Reel termina con «Comenta PALABRA y te envío…» y su mensaje va en mensajes-respuesta.md. El carrusel diario queda desactivado y el Reel de las 21:00 del 20-12 no se hace: quedan 14 publicaciones del cupo de diciembre.
 
 ## Métricas
