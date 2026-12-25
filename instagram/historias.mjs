@@ -343,4 +343,56 @@ export const historias = [
     caption:
       '¿Te ha llegado un SMS de «paquete retenido» que pide pagar 1,99 €? No pulses el enlace.\n\nComenta PAQUETE y te envío las señales y qué hacer por mensaje.\n\nFACUA alerta de que esta Navidad se multiplican los SMS que suplantan a empresas de mensajería y paquetería. Consulta siempre el envío en la web o la app oficial. Javi es un personaje; el aviso es real (fuente: FACUA, 21-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #talleres',
   },
+  {
+    slug: 'h07-marta-donativo-31-12',
+    pilar: 'ayudas',
+    chip: 'El caso de Marta',
+    personaje: 'marta',
+    escenario: 'peluqueria',
+    escenas: [
+      {
+        voz: 'Marta dona cada Navidad, pero no se lo desgrava.',
+        titulo: 'Marta dona, pero <span class="res">no desgrava</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Es peluquera, y este año quiere dar doscientos cincuenta euros a una ONG.',
+        titulo: 'Este año, <span class="res">250&nbsp;€</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Donativo de Navidad', valor: '250 €', nota: 'A una ONG' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'Siempre lo deja en la hucha, en efectivo y sin dar su nombre.',
+        titulo: 'En la hucha, <span class="res">sin nombre</span>.',
+        cara: 'preocupada', bocadillo: '¿Eso se puede desgravar?',
+        objeto: { tipo: 'recibo', etiqueta: 'Hucha', valor: 'Sin certificado', nota: 'Hacienda no lo ve' }, camara: 'cerca', sonido: 'papel',
+      },
+      {
+        voz: 'Y para la renta de este año solo cuenta lo que done antes del treinta y uno de diciembre.',
+        titulo: 'Antes del <span class="res">31 de diciembre</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '31', nota: 'Renta de 2026' }, camara: 'objeto', sonido: 'tic',
+      },
+      {
+        voz: 'La clave: de los primeros doscientos cincuenta euros, Hacienda te devuelve el ochenta por ciento.',
+        titulo: 'Te devuelven el <span class="res">80&nbsp;%</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'grafica', etiqueta: 'Lo que le cuesta', antes: '250 €', ahora: '50 €' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Ley 49/2002, art. 19 (Agencia Tributaria).',
+      },
+      {
+        voz: 'Marta donó con su DNI a una ONG acogida a la ley. Le cuesta cincuenta euros.',
+        titulo: 'Le cuesta <span class="res">50&nbsp;€</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Donativo', accion: 'Donar con DNI', ok: 'Certificado' }, camara: 'objeto', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta donativo y te envío los pasos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'DONATIVO',
+    regalo: 'y te envío los pasos para desgravarlo',
+    mensaje:
+      'Hola, aquí tienes los pasos para desgravar un donativo: 1) Dona antes del 31-12 a una entidad acogida a la Ley 49/2002 (ONG, fundación) para la renta de 2026. 2) Da tu nombre y DNI: la entidad lo comunica a Hacienda y te da el certificado. 3) Deducción: 80 % de los primeros 250 € y 40 % del resto (45 % si donas a la misma entidad tres años seguidos), con el límite del 10 % de tu base liquidable. Fuente: Ley 49/2002, art. 19, y Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=donativo-25-12',
+    caption:
+      'Si donas en Navidad sin dar tu DNI, pierdes la deducción.\n\nComenta DONATIVO y te envío los pasos para desgravarlo por mensaje.\n\nDe los primeros 250 € que dones a una entidad acogida a la Ley 49/2002, Hacienda te devuelve el 80 % en la renta: 250 € te cuestan 50 €. Para la renta de 2026, el donativo tiene que hacerse antes del 31-12. Marta es un personaje; la deducción es real (fuente: Ley 49/2002, art. 19, y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #renta2026 #peluqueria',
+  },
 ];
