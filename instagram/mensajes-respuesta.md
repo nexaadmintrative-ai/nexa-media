@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 25-12-2026 · h07-marta-donativo-31-12 · DONATIVO
+
+```
+Hola, aquí tienes los pasos para desgravar un donativo: 1) Dona antes del 31-12 a una entidad acogida a la Ley 49/2002 (ONG, fundación) para la renta de 2026. 2) Da tu nombre y DNI: la entidad lo comunica a Hacienda y te da el certificado. 3) Deducción: 80 % de los primeros 250 € y 40 % del resto (45 % si donas a la misma entidad tres años seguidos), con el límite del 10 % de tu base liquidable. Fuente: Ley 49/2002, art. 19, y Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=donativo-25-12
+```
+
 ## 24-12-2026 · h06-javi-paquete-retenido · PAQUETE
 
 ```
