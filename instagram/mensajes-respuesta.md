@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 26-12-2026 · h08-javi-furgoneta-electrica · FURGONETA
+
+```
+Hola, aquí tienes los requisitos de la libertad de amortización: 1) Vehículo nuevo eléctrico o híbrido enchufable (BEV, REEV, PHEV o de pila de combustible), afecto a tu actividad. 2) Tiene que entrar en funcionamiento (entregado y matriculado) antes del 31-12-2026. 3) Solo en estimación directa (no en módulos): restas todo su coste como gasto en la renta de 2026. 4) La deducción del 15 % no vale para vehículos del negocio. Fuente: Real Decreto-ley 2/2026 y Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=furgoneta-26-12
+```
+
 ## 25-12-2026 · h07-marta-donativo-31-12 · DONATIVO
 
 ```
