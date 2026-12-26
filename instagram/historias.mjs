@@ -395,4 +395,56 @@ export const historias = [
     caption:
       'Si donas en Navidad sin dar tu DNI, pierdes la deducción.\n\nComenta DONATIVO y te envío los pasos para desgravarlo por mensaje.\n\nDe los primeros 250 € que dones a una entidad acogida a la Ley 49/2002, Hacienda te devuelve el 80 % en la renta: 250 € te cuestan 50 €. Para la renta de 2026, el donativo tiene que hacerse antes del 31-12. Marta es un personaje; la deducción es real (fuente: Ley 49/2002, art. 19, y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #renta2026 #peluqueria',
   },
+  {
+    slug: 'h08-javi-furgoneta-electrica',
+    pilar: 'ayudas',
+    chip: 'El caso de Javi',
+    personaje: 'javi',
+    escenario: 'taller',
+    escenas: [
+      {
+        voz: 'Javi puede perder la ventaja fiscal de su furgoneta eléctrica.',
+        titulo: 'Javi puede <span class="res">perder</span> su ventaja.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Tiene un taller y ha encargado una furgoneta eléctrica nueva para el negocio.',
+        titulo: 'Una furgoneta <span class="res">eléctrica</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Pedido', valor: 'Furgoneta eléctrica', nota: 'Para el taller' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'Pero el concesionario se la entrega en enero, y él no tiene prisa.',
+        titulo: 'Se la entregan <span class="res">en enero</span>.',
+        cara: 'preocupada', bocadillo: '¿Qué más da enero?',
+        objeto: { tipo: 'calendario', mes: 'Enero', dia: '15', nota: 'Entrega prevista' }, camara: 'cerca', sonido: 'papel',
+      },
+      {
+        voz: 'Sí que importa: la ventaja solo vale si la furgoneta funciona antes del treinta y uno de diciembre.',
+        titulo: 'Solo antes del <span class="res">31 de diciembre</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '31', nota: 'Fin de la ventaja' }, camara: 'objeto', sonido: 'tic',
+      },
+      {
+        voz: 'La clave: con la libertad de amortización, puede restar todo su precio como gasto este año.',
+        titulo: 'Todo el precio, <span class="res">gasto de 2026</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'grafica', etiqueta: 'Beneficio que tributa', antes: 'Sin ella', ahora: 'Con ella' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Real Decreto-ley 2/2026 y Agencia Tributaria.',
+      },
+      {
+        voz: 'Javi pidió que se la entregaran y matricularan esta semana. Ya la usa en el taller.',
+        titulo: 'Matriculada <span class="res">a tiempo</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Entrega', accion: 'Antes del 31-12', ok: 'Matriculada' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta furgoneta y te envío los requisitos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'FURGONETA',
+    regalo: 'y te envío los requisitos para aplicarla',
+    mensaje:
+      'Hola, aquí tienes los requisitos de la libertad de amortización: 1) Vehículo nuevo eléctrico o híbrido enchufable (BEV, REEV, PHEV o de pila de combustible), afecto a tu actividad. 2) Tiene que entrar en funcionamiento (entregado y matriculado) antes del 31-12-2026. 3) Solo en estimación directa (no en módulos): restas todo su coste como gasto en la renta de 2026. 4) La deducción del 15 % no vale para vehículos del negocio. Fuente: Real Decreto-ley 2/2026 y Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=furgoneta-26-12',
+    caption:
+      'Si tu furgoneta eléctrica llega en enero, pierdes la libertad de amortización de 2026.\n\nComenta FURGONETA y te envío los requisitos para aplicarla por mensaje.\n\nHacienda prorrogó hasta 2026 la libertad de amortización para vehículos nuevos eléctricos e híbridos enchufables afectos a la actividad: en estimación directa, puedes restar todo su coste como gasto si entra en funcionamiento antes del 31-12. Javi es un personaje; el plazo es real (fuente: Real Decreto-ley 2/2026, Agencia Tributaria y Autónomos y Emprendedor, 22-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #vehiculoelectrico #talleres',
+  },
 ];
