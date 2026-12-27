@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 27-12-2026 · h09-lola-correo-hacienda · HACIENDA
+
+```
+Hola, aquí tienes las señales y qué hacer: 1) Señales: un correo o SMS «de Hacienda» que anuncia una devolución, pide tu cuenta o tu tarjeta y mete prisa. 2) Hacienda nunca pide cuentas ni tarjetas por correo o SMS, ni manda enlaces para cobrar: no pulses; escribe tú sede.agenciatributaria.gob.es. 3) Si ya diste datos, llama a tu banco y cambia tus claves. 4) Dudas: 017 de INCIBE, gratuito. Fuente: Agencia Tributaria y Asociación Española de Consumidores (26-12-2026). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=hacienda-27-12
+```
+
 ## 26-12-2026 · h08-javi-furgoneta-electrica · FURGONETA
 
 ```
