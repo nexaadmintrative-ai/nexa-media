@@ -447,4 +447,57 @@ export const historias = [
     caption:
       'Si tu furgoneta eléctrica llega en enero, pierdes la libertad de amortización de 2026.\n\nComenta FURGONETA y te envío los requisitos para aplicarla por mensaje.\n\nHacienda prorrogó hasta 2026 la libertad de amortización para vehículos nuevos eléctricos e híbridos enchufables afectos a la actividad: en estimación directa, puedes restar todo su coste como gasto si entra en funcionamiento antes del 31-12. Javi es un personaje; el plazo es real (fuente: Real Decreto-ley 2/2026, Agencia Tributaria y Autónomos y Emprendedor, 22-12-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #vehiculoelectrico #talleres',
   },
+  {
+    slug: 'h09-lola-correo-hacienda',
+    pilar: 'seguridad',
+    chip: 'El caso de Lola',
+    personaje: 'lola',
+    escenario: 'bar',
+    escenas: [
+      {
+        voz: 'A Lola le llega un correo de Hacienda: le devuelven dinero.',
+        titulo: 'Hacienda le <span class="res">devuelve dinero</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Tiene un bar, y el correo le pide su número de cuenta para hacer la devolución.',
+        titulo: 'Le piden su <span class="res">cuenta</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'recibo', etiqueta: 'Correo de «Hacienda»', valor: 'Devolución pendiente', nota: 'Pide tu número de cuenta' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Y le mete prisa: si no lo confirma hoy, pierde la devolución.',
+        titulo: 'Si no confirma, <span class="res">la pierde</span>.',
+        cara: 'preocupada', bocadillo: '¿Y si es verdad?',
+        objeto: { tipo: 'reloj', etiqueta: 'Plazo del correo', texto: 'Confirme hoy o la pierde' }, camara: 'cerca', sonido: 'tic',
+      },
+      {
+        voz: 'Los consumidores avisan: hay una oleada de correos falsos que se hacen pasar por Hacienda.',
+        titulo: 'Una oleada de <span class="res">correos falsos</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '26', nota: 'Nuevo aviso' }, camara: 'objeto', sonido: 'pop',
+        fuente: 'Fuente: Asociación Española de Consumidores, 26-12-2026.',
+      },
+      {
+        voz: 'La clave: Hacienda nunca pide tu cuenta por correo. Entra tú en su sede electrónica.',
+        titulo: 'Hacienda <span class="res">nunca</span> lo pide por correo.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'movil', app: 'Sede de la AEAT', accion: 'Mis devoluciones', ok: 'Nada pendiente' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Agencia Tributaria, aviso sobre phishing.',
+      },
+      {
+        voz: 'Lola entró ella misma en la sede: no tenía ninguna devolución pendiente.',
+        titulo: 'El correo era <span class="res">falso</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Correo de «Hacienda»', valor: 'Falso', nota: 'Borrado sin pulsar' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta Hacienda y te envío las señales.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'HACIENDA',
+    regalo: 'y te envío las señales y qué hacer',
+    mensaje:
+      'Hola, aquí tienes las señales y qué hacer: 1) Señales: un correo o SMS «de Hacienda» que anuncia una devolución, pide tu cuenta o tu tarjeta y mete prisa. 2) Hacienda nunca pide cuentas ni tarjetas por correo o SMS, ni manda enlaces para cobrar: no pulses; escribe tú sede.agenciatributaria.gob.es. 3) Si ya diste datos, llama a tu banco y cambia tus claves. 4) Dudas: 017 de INCIBE, gratuito. Fuente: Agencia Tributaria y Asociación Española de Consumidores (26-12-2026). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=hacienda-27-12',
+    caption:
+      '¿Un correo de Hacienda que te devuelve dinero y pide tu cuenta? Es falso.\n\nComenta HACIENDA y te envío las señales y qué hacer por mensaje.\n\nLa Asociación Española de Consumidores alerta de una oleada de correos que suplantan a la Agencia Tributaria con falsas devoluciones para robar datos bancarios. Hacienda nunca pide números de cuenta ni de tarjeta por correo o SMS: consulta tus trámites solo en su sede electrónica. Lola es un personaje; el aviso es real (fuente: Asociación Española de Consumidores, 26-12-2026, y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #hacienda',
+  },
 ];
