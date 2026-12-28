@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 28-12-2026 · h10-marta-salario-minimo · NÓMINA
+
+```
+Hola, aquí tienes las cifras y qué revisar: 1) Desde el 1-01-2027, el salario mínimo es de 1.286 € al mes en 14 pagas (18.004 € al año; 42,87 € al día), un 5,3 % más que en 2026. 2) Revisa la nómina de enero de quien cobre menos de 18.004 € al año, sumando todo lo que cobra. 3) Si ya cobra más en cómputo anual con complementos, la subida puede no aplicarse: compruébalo con tu gestoría. Fuente: Real Decreto 1013/2026 (BOE, 19-11-2026). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=nomina-28-12
+```
+
 ## 27-12-2026 · h09-lola-correo-hacienda · HACIENDA
 
 ```
