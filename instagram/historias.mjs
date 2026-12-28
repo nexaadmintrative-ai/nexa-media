@@ -500,4 +500,56 @@ export const historias = [
     caption:
       '¿Un correo de Hacienda que te devuelve dinero y pide tu cuenta? Es falso.\n\nComenta HACIENDA y te envío las señales y qué hacer por mensaje.\n\nLa Asociación Española de Consumidores alerta de una oleada de correos que suplantan a la Agencia Tributaria con falsas devoluciones para robar datos bancarios. Hacienda nunca pide números de cuenta ni de tarjeta por correo o SMS: consulta tus trámites solo en su sede electrónica. Lola es un personaje; el aviso es real (fuente: Asociación Española de Consumidores, 26-12-2026, y Agencia Tributaria).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #estafas #hacienda',
   },
+  {
+    slug: 'h10-marta-salario-minimo',
+    pilar: 'ayudas',
+    chip: 'El caso de Marta',
+    personaje: 'marta',
+    escenario: 'peluqueria',
+    escenas: [
+      {
+        voz: 'Marta tiene que subir el sueldo de su ayudante en enero.',
+        titulo: 'Marta tiene que <span class="res">subir un sueldo</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Es peluquera, y su ayudante cobra el salario mínimo: mil doscientos veintiún euros.',
+        titulo: 'Su ayudante cobra <span class="res">el mínimo</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Nómina de diciembre', valor: '1.221 €', nota: 'Salario mínimo de 2026' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Pensaba hacer la nómina de enero igual que la de diciembre.',
+        titulo: 'La nómina de enero, <span class="res">igual</span>.',
+        cara: 'preocupada', bocadillo: '¿Cambia algo en enero?',
+        objeto: { tipo: 'calendario', mes: 'Enero', dia: '31', nota: 'Primera nómina de 2027' }, camara: 'cerca', sonido: 'tic',
+      },
+      {
+        voz: 'Pero el uno de enero el salario mínimo sube un cinco coma tres por ciento.',
+        titulo: 'Sube un <span class="res">5,3&nbsp;%</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Enero', dia: '1', nota: 'Nuevo salario mínimo' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'La clave: en dos mil veintisiete, el mínimo es de mil doscientos ochenta y seis euros al mes.',
+        titulo: '<span class="res">1.286&nbsp;€</span> al mes, 14 pagas.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Salario mínimo 2027', valor: '1.286 €', nota: 'Al mes, 14 pagas' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Real Decreto 1013/2026 (BOE, 19-11-2026).',
+      },
+      {
+        voz: 'Marta avisó a su gestoría: la nómina de enero ya sale con la subida.',
+        titulo: 'Nómina de enero, <span class="res">al día</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Nóminas', accion: 'Actualizar enero', ok: 'Al día' }, camara: 'objeto', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta nómina y te envío las cifras.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'NÓMINA',
+    regalo: 'y te envío las cifras y qué revisar',
+    mensaje:
+      'Hola, aquí tienes las cifras y qué revisar: 1) Desde el 1-01-2027, el salario mínimo es de 1.286 € al mes en 14 pagas (18.004 € al año; 42,87 € al día), un 5,3 % más que en 2026. 2) Revisa la nómina de enero de quien cobre menos de 18.004 € al año, sumando todo lo que cobra. 3) Si ya cobra más en cómputo anual con complementos, la subida puede no aplicarse: compruébalo con tu gestoría. Fuente: Real Decreto 1013/2026 (BOE, 19-11-2026). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=nomina-28-12',
+    caption:
+      'Si tienes empleados con el salario mínimo, su nómina de enero tiene que subir.\n\nComenta NÓMINA y te envío las cifras y qué revisar por mensaje.\n\nEl Real Decreto 1013/2026 fija el salario mínimo de 2027 en 1.286 € al mes en 14 pagas (18.004 € al año), un 5,3 % más, desde el 1 de enero. Marta es un personaje; la subida es real (fuente: Real Decreto 1013/2026, BOE 19-11-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #salariominimo #nominas #peluqueria',
+  },
 ];
