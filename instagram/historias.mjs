@@ -552,4 +552,56 @@ export const historias = [
     caption:
       'Si tienes empleados con el salario mínimo, su nómina de enero tiene que subir.\n\nComenta NÓMINA y te envío las cifras y qué revisar por mensaje.\n\nEl Real Decreto 1013/2026 fija el salario mínimo de 2027 en 1.286 € al mes en 14 pagas (18.004 € al año), un 5,3 % más, desde el 1 de enero. Marta es un personaje; la subida es real (fuente: Real Decreto 1013/2026, BOE 19-11-2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #salariominimo #nominas #peluqueria',
   },
+  {
+    slug: 'h11-javi-criterio-caja',
+    pilar: 'ayudas',
+    chip: 'El caso de Javi',
+    personaje: 'javi',
+    escenario: 'taller',
+    escenas: [
+      {
+        voz: 'Javi paga a Hacienda un IVA que todavía no ha cobrado.',
+        titulo: 'Javi paga IVA <span class="res">que no ha cobrado</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Tiene un taller y repara las furgonetas de una empresa, que le paga a noventa días.',
+        titulo: 'Le pagan <span class="res">a 90 días</span>.',
+        cara: 'contenta', objeto: { tipo: 'recibo', etiqueta: 'Factura a empresa', valor: 'Cobro a 90 días', nota: 'Reparación de furgonetas' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Pero el IVA de esa factura lo ingresa en el trimestre, la haya cobrado o no.',
+        titulo: 'El IVA, <span class="res">cobre o no</span>.',
+        cara: 'preocupada', bocadillo: '¿Y si no me pagan?',
+        objeto: { tipo: 'reloj', etiqueta: 'Cobro de la factura', texto: 'Todavía sin cobrar' }, camara: 'cerca', sonido: 'tic',
+      },
+      {
+        voz: 'Este trimestre ha adelantado de su bolsillo el IVA de facturas pendientes.',
+        titulo: 'IVA pagado <span class="res">de su bolsillo</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'grafica', etiqueta: 'Dinero en caja', antes: 'Antes', ahora: 'Tras el IVA' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'La clave: con el criterio de caja, el IVA se ingresa al cobrar. Se pide hasta el treinta y uno de diciembre.',
+        titulo: 'IVA <span class="res">cuando cobras</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'calendario', mes: 'Diciembre', dia: '31', nota: 'Modelo 036' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Agencia Tributaria, criterio de caja (hasta 2 M€).',
+      },
+      {
+        voz: 'Javi presentó el modelo cero treinta y seis. Desde enero, paga el IVA cuando cobra.',
+        titulo: 'Desde enero, <span class="res">al cobrar</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Sede de la AEAT', accion: 'Modelo 036: criterio de caja', ok: 'Presentado' }, camara: 'cerca', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta caja y te envío los requisitos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'CAJA',
+    regalo: 'y te envío los requisitos y los pasos',
+    mensaje:
+      'Hola, aquí tienes los requisitos y los pasos: 1) Puedes acogerte al criterio de caja si tu volumen de operaciones de 2026 no pasa de 2 millones de euros. 2) Ingresas el IVA de tus facturas al cobrarlas (como tarde, el 31-12 del año siguiente) y deduces el IVA de tus compras al pagarlas. 3) Se pide con el modelo 036 en la sede de la Agencia Tributaria hasta el 31-12-2026, para aplicarlo desde el 1 de enero. 4) Hay que anotar las fechas de cobro y pago; si renuncias, es para tres años. Fuente: Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=caja-29-12',
+    caption:
+      'Si tus clientes te pagan a 60 o 90 días, estás adelantando a Hacienda un IVA que aún no has cobrado.\n\nComenta CAJA y te envío los requisitos y los pasos por mensaje.\n\nCon el régimen especial del criterio de caja, el IVA se ingresa cuando cobras la factura. Pueden pedirlo autónomos y empresas con hasta 2 millones de euros de volumen de operaciones, con el modelo 036 hasta el 31 de diciembre, para aplicarlo desde el 1 de enero de 2027. Javi es un personaje; el plazo es real (fuente: Agencia Tributaria, calendario del contribuyente de diciembre de 2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #iva #hacienda #talleres',
+  },
 ];
