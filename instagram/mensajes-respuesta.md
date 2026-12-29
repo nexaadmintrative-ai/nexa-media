@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 29-12-2026 · h11-javi-criterio-caja · CAJA
+
+```
+Hola, aquí tienes los requisitos y los pasos: 1) Puedes acogerte al criterio de caja si tu volumen de operaciones de 2026 no pasa de 2 millones de euros. 2) Ingresas el IVA de tus facturas al cobrarlas (como tarde, el 31-12 del año siguiente) y deduces el IVA de tus compras al pagarlas. 3) Se pide con el modelo 036 en la sede de la Agencia Tributaria hasta el 31-12-2026, para aplicarlo desde el 1 de enero. 4) Hay que anotar las fechas de cobro y pago; si renuncias, es para tres años. Fuente: Agencia Tributaria. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=caja-29-12
+```
+
 ## 28-12-2026 · h10-marta-salario-minimo · NÓMINA
 
 ```
