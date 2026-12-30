@@ -604,4 +604,55 @@ export const historias = [
     caption:
       'Si tus clientes te pagan a 60 o 90 días, estás adelantando a Hacienda un IVA que aún no has cobrado.\n\nComenta CAJA y te envío los requisitos y los pasos por mensaje.\n\nCon el régimen especial del criterio de caja, el IVA se ingresa cuando cobras la factura. Pueden pedirlo autónomos y empresas con hasta 2 millones de euros de volumen de operaciones, con el modelo 036 hasta el 31 de diciembre, para aplicarlo desde el 1 de enero de 2027. Javi es un personaje; el plazo es real (fuente: Agencia Tributaria, calendario del contribuyente de diciembre de 2026).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #iva #hacienda #talleres',
   },
+  {
+    slug: 'h12-lola-brecha-72-horas',
+    pilar: 'seguridad',
+    chip: 'El caso de Lola',
+    personaje: 'lola',
+    escenario: 'bar',
+    escenas: [
+      {
+        voz: 'A Lola le roban los datos de sus clientes. Tiene setenta y dos horas.',
+        titulo: 'Lola tiene <span class="res">72 horas</span>.',
+        cara: 'preocupada', camara: 'lejos',
+      },
+      {
+        voz: 'En el ordenador del bar guarda las reservas con los datos de sus clientes.',
+        titulo: 'Reservas con <span class="res">datos de clientes</span>.',
+        cara: 'neutral', objeto: { tipo: 'movil', app: 'Reservas del bar', accion: 'Nombre, teléfono, correo', ok: 'Guardado' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'Una mañana, alguien ha entrado en la cuenta y la lista ha desaparecido.',
+        titulo: 'La lista <span class="res">ha desaparecido</span>.',
+        cara: 'preocupada', bocadillo: '¿Y ahora qué hago?', camara: 'cerca',
+      },
+      {
+        voz: 'Lola pensaba cambiar la contraseña y olvidarlo. Pero callar puede salir caro.',
+        titulo: 'Callar <span class="res">sale caro</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'reloj', etiqueta: 'Desde que lo sabe', texto: 'El plazo ya corre' }, camara: 'objeto', sonido: 'tic',
+      },
+      {
+        voz: 'La clave: si hay riesgo, se avisa a Protección de Datos en setenta y dos horas, festivos incluidos.',
+        titulo: 'Aviso en <span class="res">72 horas</span>.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Brecha de datos', valor: '72 horas', nota: 'Avisar a la AEPD' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: AEPD y RGPD, art. 33 (aviso del 21-12-2026).',
+      },
+      {
+        voz: 'Lola lo notificó a la Agencia y activó la verificación en dos pasos.',
+        titulo: 'Aviso enviado <span class="res">a tiempo</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Sede de la AEPD', accion: 'Notificar brecha', ok: 'Enviado' }, camara: 'objeto', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta brecha y te envío los pasos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'BRECHA',
+    regalo: 'y te envío los pasos de las 72 horas',
+    mensaje:
+      'Hola, aquí tienes los pasos de las 72 horas: 1) Si roban, borran o filtran datos de clientes o empleados, el plazo empieza cuando lo sabes y cuenta festivos. 2) Usa la herramienta gratuita Asesora Brecha de la AEPD para saber si hay riesgo. 3) Si lo hay, notifícalo en el formulario de brechas de la sede de la AEPD; si te falta información, envía un aviso inicial y complétalo después. 4) Cambia contraseñas y activa la verificación en dos pasos. Fuente: AEPD y RGPD (art. 33). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=brecha-30-12',
+    caption:
+      'Si te roban los datos de tus clientes, tienes 72 horas para avisar a Protección de Datos.\n\nComenta BRECHA y te envío los pasos de las 72 horas por mensaje.\n\nEl RGPD obliga a notificar a la AEPD una brecha de datos personales en un máximo de 72 horas desde que la conoces, si supone un riesgo para las personas afectadas. La AEPD lo ha recordado este mes ante la oleada de ciberataques, y FACUA alerta de la que considera la mayor de la historia en España. Lola es un personaje; el plazo es real (fuente: AEPD, recomendaciones del 21-12-2026, y RGPD, art. 33).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #protecciondedatos #hosteleria',
+  },
 ];
