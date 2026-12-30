@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 30-12-2026 · h12-lola-brecha-72-horas · BRECHA
+
+```
+Hola, aquí tienes los pasos de las 72 horas: 1) Si roban, borran o filtran datos de clientes o empleados, el plazo empieza cuando lo sabes y cuenta festivos. 2) Usa la herramienta gratuita Asesora Brecha de la AEPD para saber si hay riesgo. 3) Si lo hay, notifícalo en el formulario de brechas de la sede de la AEPD; si te falta información, envía un aviso inicial y complétalo después. 4) Cambia contraseñas y activa la verificación en dos pasos. Fuente: AEPD y RGPD (art. 33). Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=brecha-30-12
+```
+
 ## 29-12-2026 · h11-javi-criterio-caja · CAJA
 
 ```
