@@ -10,6 +10,12 @@ Lo escribe la tarea de Reels al publicar cada uno. El más nuevo, arriba.
 
 ---
 
+## 31-12-2026 · h13-marta-modelo-130 · IRPF
+
+```
+Hola, aquí tienes los requisitos y qué cambia en el modelo 130 en 2027: 1) Dejas de presentarlo si en 2025 tu cifra de negocios fue menor de 85.000 € y tu renta de 2025 salió a devolver al menos todo lo que adelantaste en los 130. 2) Si sigues obligado y no llegaste a 250.000 €, pagas el 19 % en lugar del 20 %. 3) En módulos sigue el modelo 131. Revisa tu caso con tu gestoría antes del primer plazo, en abril. Fuente: Real Decreto-ley 43/2026 (BOE, 25-11-2026), convalidado el 22-12-2026. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=irpf-31-12
+```
+
 ## 30-12-2026 · h12-lola-brecha-72-horas · BRECHA
 
 ```
