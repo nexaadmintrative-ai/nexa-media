@@ -655,4 +655,56 @@ export const historias = [
     caption:
       'Si te roban los datos de tus clientes, tienes 72 horas para avisar a Protección de Datos.\n\nComenta BRECHA y te envío los pasos de las 72 horas por mensaje.\n\nEl RGPD obliga a notificar a la AEPD una brecha de datos personales en un máximo de 72 horas desde que la conoces, si supone un riesgo para las personas afectadas. La AEPD lo ha recordado este mes ante la oleada de ciberataques, y FACUA alerta de la que considera la mayor de la historia en España. Lola es un personaje; el plazo es real (fuente: AEPD, recomendaciones del 21-12-2026, y RGPD, art. 33).\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #ciberseguridad #protecciondedatos #hosteleria',
   },
+  {
+    slug: 'h13-marta-modelo-130',
+    pilar: 'ayudas',
+    chip: 'El caso de Marta',
+    personaje: 'marta',
+    escenario: 'peluqueria',
+    escenas: [
+      {
+        voz: 'Marta adelanta a Hacienda dinero que luego le devuelven.',
+        titulo: 'Marta adelanta <span class="res">de más</span>.',
+        cara: 'neutral', camara: 'lejos',
+      },
+      {
+        voz: 'Es peluquera, y cada trimestre paga a cuenta el veinte por ciento de lo que gana.',
+        titulo: 'El <span class="res">20&nbsp;%</span> cada trimestre.',
+        cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Modelo 130', valor: '20 %', nota: 'Pago a cuenta del IRPF' }, camara: 'objeto', sonido: 'papel',
+      },
+      {
+        voz: 'Y en su última renta, Hacienda le devolvió todo lo que había adelantado.',
+        titulo: 'Y luego <span class="res">se lo devuelven</span>.',
+        cara: 'preocupada', bocadillo: '¿Para qué adelanto tanto?',
+        objeto: { tipo: 'recibo', etiqueta: 'Renta de 2025', valor: 'A devolver', nota: 'Todo lo adelantado' }, camara: 'cerca', sonido: 'tic',
+      },
+      {
+        voz: 'Pero desde mañana, uno de enero, el modelo ciento treinta cambia.',
+        titulo: 'Desde mañana, <span class="res">cambia</span>.',
+        cara: 'sorprendida', objeto: { tipo: 'calendario', mes: 'Enero', dia: '1', nota: 'Nuevo modelo 130' }, camara: 'objeto', sonido: 'pop',
+      },
+      {
+        voz: 'La clave: con menos de ochenta y cinco mil euros y la renta a devolver, dejas de presentarlo.',
+        titulo: 'Menos de <span class="res">85.000&nbsp;€</span>: sin 130.',
+        quien: 'carmen', cara: 'neutral', objeto: { tipo: 'recibo', etiqueta: 'Modelo 130 en 2027', valor: 'No se presenta', nota: 'Y si sigues, al 19 %' }, camara: 'objeto', sonido: 'ding',
+        fuente: 'Fuente: Real Decreto-ley 43/2026 (BOE, 25-11-2026).',
+      },
+      {
+        voz: 'Marta lo comprobó con su gestoría: en dos mil veintisiete ya no adelanta nada.',
+        titulo: 'En 2027, <span class="res">sin adelantos</span>.',
+        cara: 'contenta', objeto: { tipo: 'movil', app: 'Gestoría', accion: 'Revisar modelo 130', ok: 'No lo presentas' }, camara: 'objeto', sonido: 'ding',
+      },
+      {
+        voz: 'Comenta IRPF y te envío los requisitos.',
+        titulo: 'Te lo envío por mensaje.',
+        cara: 'contenta', camara: 'lejos', cierre: true,
+      },
+    ],
+    palabra: 'IRPF',
+    regalo: 'y te envío los requisitos y qué cambia',
+    mensaje:
+      'Hola, aquí tienes los requisitos y qué cambia en el modelo 130 en 2027: 1) Dejas de presentarlo si en 2025 tu cifra de negocios fue menor de 85.000 € y tu renta de 2025 salió a devolver al menos todo lo que adelantaste en los 130. 2) Si sigues obligado y no llegaste a 250.000 €, pagas el 19 % en lugar del 20 %. 3) En módulos sigue el modelo 131. Revisa tu caso con tu gestoría antes del primer plazo, en abril. Fuente: Real Decreto-ley 43/2026 (BOE, 25-11-2026), convalidado el 22-12-2026. Si quieres que Nexa te avise de lo que cambia para tu negocio, la beta es gratuita: https://nexa-web.app/acceso?utm_source=instagram&utm_medium=comentario&utm_campaign=irpf-31-12',
+    caption:
+      'Si facturas menos de 85.000 € y la renta te devuelve todo lo que adelantas en el modelo 130, en 2027 dejas de presentarlo.\n\nComenta IRPF y te envío los requisitos y qué cambia por mensaje.\n\nEl Real Decreto-ley 43/2026, convalidado el 22 de diciembre, exonera del modelo 130 desde 2027 a quien facture menos de 85.000 € y tenga la renta del año de referencia a devolver por al menos lo adelantado; quien siga obligado y facture menos de 250.000 € pagará el 19 % en lugar del 20 %. Marta es un personaje; el cambio es real (fuente: Real Decreto-ley 43/2026, BOE 25-11-2026). Consulta tu caso con tu gestoría.\n\nBeta gratuita, enlace en la biografía.\n\n#autonomos #pymes #irpf #hacienda #peluqueria',
+  },
 ];
